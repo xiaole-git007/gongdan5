@@ -1,0 +1,13 @@
+redis
+visual
+ollama
+qdrant
+agent
+audio
+fusion
+minio
+postgres
+backend
+frontend
+grafana
+prometheus

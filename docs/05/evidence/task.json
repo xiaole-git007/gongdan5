@@ -1,0 +1,76 @@
+{
+  "id": "IQ-33942FD7205547",
+  "state": "已完成",
+  "hashes": {
+    "image": "2d3b55d3b975d302e7c485b6a674c1b9b17d818040b2d0c71a4a84ad69d6faf1",
+    "audio": "0b8ec84e6d2c04e44267d828c6950fb2525d944cd7905cf2a69675b4b0e84052"
+  },
+  "trace": [
+    {
+      "node": "visual",
+      "ms": 73.3,
+      "time": "2026-12-28T02:24:17.381894+00:00"
+    },
+    {
+      "node": "audio",
+      "ms": 6.0,
+      "time": "2026-12-28T02:24:17.381894+00:00"
+    },
+    {
+      "node": "fusion",
+      "ms": 0.0,
+      "time": "2026-12-28T02:24:17.387392+00:00"
+    },
+    {
+      "node": "agent",
+      "ms": 2359.3,
+      "time": "2026-12-28T02:24:19.756054+00:00"
+    }
+  ],
+  "post": {
+    "id": "50009b06b60b4052b169c33b8a7fb126",
+    "stamp": "2026-12-28T02:24:17.272004+00:00",
+    "kind": "api",
+    "source": "/api/tasks",
+    "task": "IQ-33942FD7205547",
+    "code": 202,
+    "ms": 21.14,
+    "error": "",
+    "name": "",
+    "version": "",
+    "output": "",
+    "method": "POST"
+  },
+  "audio": {
+    "base_score": 0.38374704867601395,
+    "secondary": 0.9921685457229614,
+    "review_policy": "guard-2",
+    "version": "audio_v3.1 · ONNX",
+    "score": 0.4252103726565838,
+    "threshold": 0.3971659541130066,
+    "status": "异常",
+    "confidence": null,
+    "reasons": [
+      "标准化分支补判，需复听",
+      "模型分歧"
+    ],
+    "duration": 10.0,
+    "rate": 16000,
+    "inspection_id": "IQ-33942FD7205547",
+    "ms": 6.0
+  },
+  "fusion": {
+    "status": "NG",
+    "rule": "R2 双模态异常",
+    "reasons": [
+      "音频置信不足",
+      "标准化分支补判，需复听",
+      "模型分歧"
+    ],
+    "review_required": true,
+    "version": "03-3 rule-1.1 / 教学配对",
+    "inspection_id": "IQ-33942FD7205547",
+    "ms": 0.0
+  },
+  "observation": "未见明显异常"
+}

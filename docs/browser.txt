@@ -1,1 +1,0 @@
-PASS login, images, audio, review form, HTML, service status, sample input, mobile

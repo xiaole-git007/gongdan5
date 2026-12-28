@@ -1,0 +1,6 @@
+正在检查工单 05 服务…
+8501 visual-service 就绪
+8500 backend 就绪
+8503 fusion-service 就绪
+8504 diagnosis-agent 就绪
+8502 audio-service 就绪

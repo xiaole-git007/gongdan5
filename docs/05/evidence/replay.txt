@@ -1,0 +1,27 @@
+检查 QC05-v1 样本、分区和校准参数
+水泵音频 100 / 1138
+水泵音频 200 / 1138
+水泵音频 300 / 1138
+水泵音频 400 / 1138
+水泵音频 500 / 1138
+水泵音频 600 / 1138
+水泵音频 700 / 1138
+水泵音频 800 / 1138
+水泵音频 900 / 1138
+水泵音频 1000 / 1138
+水泵音频 1100 / 1138
+水泵音频 1138 / 1138
+{"key": "audio", "name": "水泵音频", "before": {"version": "audio_v3.0 · ONNX", "n": 1138, "tp": 40, "tn": 1031, "fp": 5, "fn": 62, "accuracy": 0.9411247803163445, "precision": 0.8888888888888888, "recall": 0.39215686274509803, "f1": 0.54421768707483, "auc": 0.878368915133621, "review": 612, "unreviewed_fn": 3}, "after": {"version": "audio_v3.1 · ONNX", "n": 1138, "tp": 42, "tn": 1026, "fp": 10, "fn": 60, "accuracy": 0.9384885764499121, "precision": 0.8076923076923077, "recall": 0.4117647058823529, "f1": 0.5454545454545454, "auc": 0.8757759860701038, "review": 612, "unreviewed_fn": 3}}
+Creating new Ultralytics Settings v0.0.7 file
+View Ultralytics Settings with 'yolo settings' or at 'D:\OpenAlGPT\\05-Badcase\industrial-quality-inspection\runtime\acceptance\20261228T022415Z\replay\yolo\Ultralytics\settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+铸件分类 100 / 715
+铸件分类 200 / 715
+铸件分类 300 / 715
+铸件分类 400 / 715
+铸件分类 500 / 715
+铸件分类 600 / 715
+铸件分类 700 / 715
+铸件分类 715 / 715
+{"key": "cast", "name": "铸件分类", "before": {"version": "D03 · ResNet50", "n": 715, "tp": 451, "tn": 257, "fp": 5, "fn": 2, "accuracy": 0.9902097902097902, "precision": 0.9890350877192983, "recall": 0.9955849889624724, "f1": 0.9922992299229924, "auc": 0.9989552263956996, "review": 0, "unreviewed_fn": null}, "after": {"version": "D03 · ResNet50", "n": 715, "tp": 451, "tn": 257, "fp": 5, "fn": 2, "accuracy": 0.9902097902097902, "precision": 0.9890350877192983, "recall": 0.9955849889624724, "f1": 0.9922992299229924, "auc": 0.9989552263956996, "review": 0, "unreviewed_fn": null}}
+完成 D:\OpenAlGPT\工单合集\工单05-运行监控、Badcase分析与模型优化\industrial-quality-inspection\runtime\acceptance\20261228T022415Z\replay 用时 35.492 秒

@@ -1,0 +1,171 @@
+{
+ "dataset": "QC05-v1",
+ "sha256": "cb63865041b3646888c644e118644d1a569740c1e8082fd118e578b61ea147ad",
+ "partitions_sha256": "6abce4145f03dee1f84968f1cda1e2e1fb64ad7545f3cc52aaa53c99dcde6723",
+ "n": 1853,
+ "modules": [
+  {
+   "key": "audio",
+   "name": "水泵音频",
+   "before": {
+    "version": "audio_v3.0 · ONNX",
+    "n": 1138,
+    "tp": 40,
+    "tn": 1031,
+    "fp": 5,
+    "fn": 62,
+    "accuracy": 0.9411247803163445,
+    "precision": 0.8888888888888888,
+    "recall": 0.39215686274509803,
+    "f1": 0.54421768707483,
+    "auc": 0.878368915133621,
+    "review": 612,
+    "unreviewed_fn": 3
+   },
+   "after": {
+    "version": "audio_v3.1 · ONNX",
+    "n": 1138,
+    "tp": 42,
+    "tn": 1026,
+    "fp": 10,
+    "fn": 60,
+    "accuracy": 0.9384885764499121,
+    "precision": 0.8076923076923077,
+    "recall": 0.4117647058823529,
+    "f1": 0.5454545454545454,
+    "auc": 0.8757759860701038,
+    "review": 612,
+    "unreviewed_fn": 3
+   }
+  },
+  {
+   "key": "cast",
+   "name": "铸件分类",
+   "before": {
+    "version": "D03 · ResNet50",
+    "n": 715,
+    "tp": 451,
+    "tn": 257,
+    "fp": 5,
+    "fn": 2,
+    "accuracy": 0.9902097902097902,
+    "precision": 0.9890350877192983,
+    "recall": 0.9955849889624724,
+    "f1": 0.9922992299229924,
+    "auc": 0.9989552263956996,
+    "review": 0,
+    "unreviewed_fn": null
+   },
+   "after": {
+    "version": "D03 · ResNet50",
+    "n": 715,
+    "tp": 451,
+    "tn": 257,
+    "fp": 5,
+    "fn": 2,
+    "accuracy": 0.9902097902097902,
+    "precision": 0.9890350877192983,
+    "recall": 0.9955849889624724,
+    "f1": 0.9922992299229924,
+    "auc": 0.9989552263956996,
+    "review": 0,
+    "unreviewed_fn": null
+   }
+  }
+ ],
+ "changed": [
+  {
+   "id": "D04_03089",
+   "label": 1,
+   "before": 0,
+   "after": 1,
+   "before_score": 0.36566586792469025,
+   "after_score": 0.40570508792996407,
+   "threshold": 0.3971659541130066
+  },
+  {
+   "id": "D04_03092",
+   "label": 1,
+   "before": 0,
+   "after": 1,
+   "before_score": 0.38374704867601395,
+   "after_score": 0.4252103726565838,
+   "threshold": 0.3971659541130066
+  },
+  {
+   "id": "D04_03172",
+   "label": 0,
+   "before": 0,
+   "after": 1,
+   "before_score": 0.38174179941415787,
+   "after_score": 0.42343129321932793,
+   "threshold": 0.3971659541130066
+  },
+  {
+   "id": "D04_03178",
+   "label": 0,
+   "before": 0,
+   "after": 1,
+   "before_score": 0.36363255977630615,
+   "after_score": 0.4039515192806721,
+   "threshold": 0.3971659541130066
+  },
+  {
+   "id": "D04_03179",
+   "label": 0,
+   "before": 0,
+   "after": 1,
+   "before_score": 0.3749096468091011,
+   "after_score": 0.41731052204966546,
+   "threshold": 0.3971659541130066
+  },
+  {
+   "id": "D04_03203",
+   "label": 0,
+   "before": 0,
+   "after": 1,
+   "before_score": 0.3798350617289543,
+   "after_score": 0.4226243506371975,
+   "threshold": 0.3971659541130066
+  },
+  {
+   "id": "D04_03315",
+   "label": 0,
+   "before": 0,
+   "after": 1,
+   "before_score": 0.37588265538215637,
+   "after_score": 0.41172925487160683,
+   "threshold": 0.3971659541130066
+  }
+ ],
+ "method": "标准化分支超过验证集正常样本的 99.5% 分位数时，将超出部分的 25% 加入音频分数。补判仍须复听。铸件模型保持不变。",
+ "generated": "2026-12-28T02:23:14.956021+00:00",
+ "seconds": 42.575,
+ "models": {
+  "models/pump.onnx": "20dcdc12d2ab89fe87a82ea33abf6c3dbe92803371748aa78037113d0bdb8a4a",
+  "models/fusion.json": "5f7ca365ac387846c1d73e46d1cb50d9e83a93ca7b8bf41c06eb222616b9f220",
+  "models/d05.sha256": "0edea28a8f1124544f4e32bdc8ea3745b417968ea0a8df4c4fb9d1900e4ac36a",
+  "models/audio_v31.json": "1ec24da7fd0139faafee17cfe766543b3b9a791c98bad851da0948639bd548aa",
+  "models/threshold.json": "f0d548ed84351de4240a78451210f1b7a8e1be4e23305bd73a43e433bcfa2d65",
+  "models/cast.npz": "b6c61f41b8a6f25dfce7fd2c821087edd56e273d120cd05b181d7296806d9431",
+  "models/resnet50-11ad3fa6.pth": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+ },
+ "code": {
+  "evaluation/calibration/audio_v30.py": "ff2b396d575313945230bbaeb15784d53049e0ce6409abc996dfc392dcc8a422",
+  "services/audio-service/main.py": "c0993cef284fba214399a3d2fbcffa40113b1e8944ef54a95f4a6e00b43aea6a",
+  "services/visual-service/main.py": "f494d0e53f5c28dfb3c68170a498fb068df7e9ffa18e537737c738b45a2da2eb",
+  "services/dsp.py": "6f437bc04d35561aa4a9ca49625f0c798cc6542d30d518ed8c7a85641e4302c9",
+  "evaluation/run.py": "1f27d8d9cdc83f82c5f897bdf303350763ae0696a64676ddc5ecffe487b020d7",
+  "evaluation/fit.py": "95a896600b95f618161da3455c1d6f8eb5043895894cf11a124ef6b54a502ee7",
+  "evaluation/freeze.py": "5831252970c835a28e464746e2bd1ccda39b5b3291b5e4db2dad5a8f7bc59fbe"
+ },
+ "environment": {
+  "python": "3.9.25",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "onnxruntime": "1.19.2",
+  "torch": "2.3.0+cu121",
+  "opencv": "5.0.0",
+  "device": "cuda"
+ }
+}

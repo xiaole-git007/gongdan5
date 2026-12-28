@@ -1,0 +1,6 @@
+TC05-009 PASS | QC05-v1 1853 files, D04 1036/102, D03 262/453 (normal/abnormal). 11489 distinct partition digests.
+D03 lower-similarity subset | {"n": 600, "tn": 177, "fp": 3, "fn": 2, "tp": 418, "accuracy": 0.9916666666666667, "precision": 0.9928741092636579, "recall": 0.9952380952380953, "f1": 0.9940546967895363, "auc": 0.9988624338624339, "review": 0, "unreviewed_fn": null}
+TC05-010 PASS | Accuracy, precision, recall, F1, pairwise AUC and confusion counts independently recomputed for all 4 evaluations.
+TC05-011 PASS | 7 compensated decisions including D04_03092. 2 fewer misses, 5 additional false alerts. All 7 require review.
+TC05-012 PASS | 3706 paired predictions checked against independent run, same manifest and labels. Scores within 0.0001.
+TC05-013 PASS | audio_v3.0 -> audio_v3.1, QC05-v1 cb63865041b3, code c0993cef284f, calibration 1ec24da7fd01.

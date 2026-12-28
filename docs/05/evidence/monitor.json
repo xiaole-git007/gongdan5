@@ -1,0 +1,456 @@
+{
+  "since": "2026-12-27T02:24:28.788681+00:00",
+  "calls": 28,
+  "errors": 4,
+  "tasks": 2,
+  "models": [
+    {
+      "service": "audio-service",
+      "name": "Pump CNN × 2",
+      "version": "audio_v3.1 · ONNX · guard-2",
+      "count": 2,
+      "avg_ms": 8.7,
+      "max_ms": 11.4,
+      "failures": 0
+    },
+    {
+      "service": "audio-service",
+      "name": "Pump CNN × 2",
+      "version": "未返回",
+      "count": 2,
+      "avg_ms": null,
+      "max_ms": null,
+      "failures": 2
+    },
+    {
+      "service": "diagnosis-agent",
+      "name": "Qwen3-VL + RAG",
+      "version": "qwen3-vl:2b + qwen3-embedding:0.6b",
+      "count": 2,
+      "avg_ms": 2280.9,
+      "max_ms": 2359.3,
+      "failures": 0
+    },
+    {
+      "service": "fusion-service",
+      "name": "规则融合",
+      "version": "03-3 rule-1.1 / 教学配对",
+      "count": 2,
+      "avg_ms": 0.0,
+      "max_ms": 0.0,
+      "failures": 0
+    },
+    {
+      "service": "visual-service",
+      "name": "ResNet50",
+      "version": "D03 · ResNet50",
+      "count": 3,
+      "avg_ms": 33.2,
+      "max_ms": 73.3,
+      "failures": 0
+    }
+  ],
+  "requests": [
+    {
+      "stamp": "2026-12-28T02:24:28.780276+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.72,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:28.267725+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 3.42,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:27.753071+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 2.51,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:27.240915+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.73,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:26.729213+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.67,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:26.223142+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.36,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:26.197932+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "POST",
+      "path": "/api/tasks/{uid}/retry",
+      "code": 200,
+      "ms": 3.03,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:26.192415+00:00",
+      "task": "",
+      "method": "GET",
+      "path": "/api/monitor",
+      "code": 200,
+      "ms": 2.25,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:26.188163+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.2,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:25.664166+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.32,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:25.155301+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.14,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:24.647727+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.17,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:24.132648+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.21,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:23.626506+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.16,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:23.599802+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "method": "POST",
+      "path": "/api/tasks",
+      "code": 202,
+      "ms": 5.37,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:21.460339+00:00",
+      "task": "",
+      "method": "GET",
+      "path": "/api/status",
+      "code": 200,
+      "ms": 2136.73,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:19.885253+00:00",
+      "task": "",
+      "method": "GET",
+      "path": "/api/monitor",
+      "code": 200,
+      "ms": 4.53,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:19.876748+00:00",
+      "task": "IQ-33942FD7205547",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 2.62,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:19.361632+00:00",
+      "task": "IQ-33942FD7205547",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.5,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:18.844735+00:00",
+      "task": "IQ-33942FD7205547",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.35,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:18.329413+00:00",
+      "task": "IQ-33942FD7205547",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 2.44,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:17.807983+00:00",
+      "task": "IQ-33942FD7205547",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.84,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:17.301259+00:00",
+      "task": "IQ-33942FD7205547",
+      "method": "GET",
+      "path": "/api/tasks/{uid}",
+      "code": 200,
+      "ms": 1.54,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:17.272004+00:00",
+      "task": "IQ-33942FD7205547",
+      "method": "POST",
+      "path": "/api/tasks",
+      "code": 202,
+      "ms": 21.14,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:17.264699+00:00",
+      "task": "",
+      "method": "POST",
+      "path": "/api/products",
+      "code": 200,
+      "ms": 3.32,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:16.989395+00:00",
+      "task": "",
+      "method": "GET",
+      "path": "/api/status",
+      "code": 200,
+      "ms": 271.84,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:16.803681+00:00",
+      "task": "",
+      "method": "POST",
+      "path": "/api/login",
+      "code": 200,
+      "ms": 2.95,
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:16.800165+00:00",
+      "task": "",
+      "method": "GET",
+      "path": "/api/*",
+      "code": 401,
+      "ms": 0.12,
+      "error": "未登录或会话过期"
+    }
+  ],
+  "inferences": [
+    {
+      "stamp": "2026-12-28T02:24:28.784680+00:00",
+      "task": "SIM-TIMEOUT",
+      "service": "audio-service",
+      "name": "Pump CNN × 2",
+      "version": "未返回",
+      "ms": 0.11,
+      "code": 504,
+      "output": "失败",
+      "error": "模型推理超时 · ReadTimeout"
+    },
+    {
+      "stamp": "2026-12-28T02:24:26.244314+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "service": "diagnosis-agent",
+      "name": "Qwen3-VL + RAG",
+      "version": "qwen3-vl:2b + qwen3-embedding:0.6b",
+      "ms": 2202.5,
+      "code": 200,
+      "output": "未见明显异常",
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:26.238812+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "service": "fusion-service",
+      "name": "规则融合",
+      "version": "03-3 rule-1.1 / 教学配对",
+      "ms": 0.0,
+      "code": 200,
+      "output": "NG",
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:26.205094+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "service": "audio-service",
+      "name": "Pump CNN × 2",
+      "version": "audio_v3.1 · ONNX · guard-2",
+      "ms": 11.4,
+      "code": 200,
+      "output": "异常",
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:26.203702+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "service": "visual-service",
+      "name": "ResNet50",
+      "version": "D03 · ResNet50",
+      "ms": 7.4,
+      "code": 200,
+      "output": "NG",
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:23.620997+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "service": "audio-service",
+      "name": "Pump CNN × 2",
+      "version": "未返回",
+      "ms": 2043.28,
+      "code": 503,
+      "output": "失败",
+      "error": "服务不可用 · ConnectError"
+    },
+    {
+      "stamp": "2026-12-28T02:24:23.613701+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "service": "visual-service",
+      "name": "ResNet50",
+      "version": "D03 · ResNet50",
+      "ms": 18.9,
+      "code": 200,
+      "output": "NG",
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:17.388416+00:00",
+      "task": "IQ-33942FD7205547",
+      "service": "diagnosis-agent",
+      "name": "Qwen3-VL + RAG",
+      "version": "qwen3-vl:2b + qwen3-embedding:0.6b",
+      "ms": 2359.3,
+      "code": 200,
+      "output": "未见明显异常",
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:17.384159+00:00",
+      "task": "IQ-33942FD7205547",
+      "service": "fusion-service",
+      "name": "规则融合",
+      "version": "03-3 rule-1.1 / 教学配对",
+      "ms": 0.0,
+      "code": 200,
+      "output": "NG",
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:17.310765+00:00",
+      "task": "IQ-33942FD7205547",
+      "service": "audio-service",
+      "name": "Pump CNN × 2",
+      "version": "audio_v3.1 · ONNX · guard-2",
+      "ms": 6.0,
+      "code": 200,
+      "output": "异常",
+      "error": ""
+    },
+    {
+      "stamp": "2026-12-28T02:24:17.303762+00:00",
+      "task": "IQ-33942FD7205547",
+      "service": "visual-service",
+      "name": "ResNet50",
+      "version": "D03 · ResNet50",
+      "ms": 73.3,
+      "code": 200,
+      "output": "NG",
+      "error": ""
+    }
+  ],
+  "exceptions": [
+    {
+      "stamp": "2026-12-28T02:24:28.784680+00:00",
+      "task": "SIM-TIMEOUT",
+      "source": "audio-service",
+      "detail": "模型推理超时 · ReadTimeout"
+    },
+    {
+      "stamp": "2026-12-28T02:24:23.620997+00:00",
+      "task": "IQ-3B2B8A4A3EB94B",
+      "source": "audio-service",
+      "detail": "服务不可用 · ConnectError"
+    },
+    {
+      "stamp": "2026-12-28T02:24:23.524829+00:00",
+      "task": "",
+      "source": "audio-service",
+      "detail": "健康检查失败 · ConnectError"
+    },
+    {
+      "stamp": "2026-12-28T02:24:16.800165+00:00",
+      "task": "",
+      "source": "/api/*",
+      "detail": "未登录或会话过期"
+    }
+  ]
+}

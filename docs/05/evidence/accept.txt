@@ -1,0 +1,20 @@
+工单 05 本地验收    runtime\acceptance\20261228T022415Z
+正在执行 launch
+正在执行 monitor
+TC05-001 PASS | 监控鉴权、首页可访问，六项就绪
+TC05-002 PASS | IQ-33942FD7205547 POST /api/tasks 返回 202，21.14 ms，完成归档
+TC05-003 PASS | 四阶段输出、版本及耗时齐全。BC-005 新分 0.425210，保留复核
+TC05-004 PASS | IQ-3B2B8A4A3EB94B 停止独立音频副本，记录 503 并原单重试成功。模拟超时另记 504
+正在执行 badcases
+TC05-005 PASS | IQ-BC05DEMO 临时库，六类创建各 201，BC-005 推理快照及图音摘要一致，失败任务 409，非法参数 422
+TC05-006 PASS | 六类筛选与统计一致，含临时记录的音频 9、视觉 5，其他各 1
+TC05-007 PASS | BC-005 模拟复核两版，旧版重提 409，重连及重新初始化后两版保留，原预测和公开标签未变
+TC05-008 PASS | 12 条逐案分析均命中基线错判，媒体摘要、原因、建议及报告编号齐全
+正在执行 replay
+正在执行 evaluation
+TC05-009 PASS | QC05-v1 1853 files, D04 1036/102, D03 262/453 (normal/abnormal). 11489 distinct partition digests.
+TC05-010 PASS | Accuracy, precision, recall, F1, pairwise AUC and confusion counts independently recomputed for all 4 evaluations.
+TC05-011 PASS | 7 compensated decisions including D04_03092. 2 fewer misses, 5 additional false alerts. All 7 require review.
+TC05-012 PASS | 3706 paired predictions checked against independent run, same manifest and labels. Scores within 0.0001.
+TC05-013 PASS | audio_v3.0 -> audio_v3.1, QC05-v1 cb63865041b3, code c0993cef284f, calibration 1ec24da7fd01.
+13 / 13 通过。模拟故障的详细日志与同集复跑结果均已保留。

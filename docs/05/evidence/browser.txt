@@ -1,0 +1,10 @@
+PASS monitor
+PASS badcase
+PASS evaluation
+PASS desk
+PASS mobile-monitor
+PASS mobile-badcases
+PASS mobile-evaluation
+PASS mobile-desk
+PASS mobile-products
+PASS 样本预览、评测跳转、创建与复核弹窗、HTML 报告下载、五页移动端宽度，无脚本或 HTTP 错误
