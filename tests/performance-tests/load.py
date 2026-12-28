@@ -2,7 +2,7 @@ import httpx, time, os, json, threading, math, statistics, base64
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 
-base = os.getenv("BASE", "http://127.0.0.1:8400")
+base = os.getenv("BASE", "http://127.0.0.1:8500")
 c = httpx.Client(base_url=base + "/api/", trust_env=False, timeout=200)
 c.post(
     "login", data=dict(account="inspector", secret=os.getenv("QC_PASSWORD", ""))
@@ -59,7 +59,7 @@ def save():
 
 
 if not os.getenv("BASE"):
-    for port, name in [(8401, "visual"), (8402, "audio")]:
+    for port, name in [(8501, "visual"), (8502, "audio")]:
         run(
             name,
             lambda i: c.post(

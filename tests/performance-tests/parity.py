@@ -13,7 +13,7 @@ for uid in ["D04_04029", "D04_03101", "D04_04028", "D04_03068", "D04_03076", "D0
     )
     new = (
         c.post(
-            "http://127.0.0.1:8402/infer",
+            "http://127.0.0.1:8502/infer",
             json=dict(inspection_id=uid, audio=b64encode(wav).decode()),
         )
         .raise_for_status()

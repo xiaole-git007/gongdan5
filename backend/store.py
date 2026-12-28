@@ -2,10 +2,10 @@ import os, io, json, secrets, time
 from pathlib import Path
 from sqlalchemy import create_engine, text
 
-root = Path("runtime")
-root.mkdir(exist_ok=True)
+root = Path(os.getenv("QC_RUNTIME", "runtime"))
+root.mkdir(parents=True, exist_ok=True)
 engine = create_engine(
-    os.getenv("DATABASE_URL", "sqlite:///runtime/quality.sqlite"), pool_pre_ping=True
+    os.getenv("DATABASE_URL", f"sqlite:///{root.as_posix()}/quality.sqlite"), pool_pre_ping=True
 )
 with engine.begin() as c:
     for sql in Path("database/init.sql").read_text().split(";"):

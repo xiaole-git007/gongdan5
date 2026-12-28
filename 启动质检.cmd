@@ -1,7 +1,8 @@
 @echo off
 cd /d "%~dp0"
-if exist "D:\jieshiqi\envs\yolo\python.exe" (
-  "D:\jieshiqi\envs\yolo\python.exe" -X utf8 launch.py
-) else (
- python -X utf8 launch.py
-)
+setlocal
+set "PY=python"
+if exist "D:\jieshiqi\envs\yolo\python.exe" set "PY=D:\jieshiqi\envs\yolo\python.exe"
+if exist ".venv\Scripts\python.exe" set "PY=.venv\Scripts\python.exe"
+"%PY%" -X utf8 launch.py %*
+if errorlevel 1 pause

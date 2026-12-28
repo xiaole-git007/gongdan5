@@ -2,7 +2,7 @@ import httpx, time, os
 from pathlib import Path
 
 c = httpx.Client(
-    base_url=os.getenv("BASE", "http://127.0.0.1:8400") + "/api/",
+    base_url=os.getenv("BASE", "http://127.0.0.1:8500") + "/api/",
     timeout=60,
     trust_env=False,
 )
@@ -11,7 +11,7 @@ c.post(
 ).raise_for_status()
 for k, n in [("pcb", "PCB 控制板"), ("cast", "泵体叶轮")]:
     code = "DEMO-" + k.upper()
-    r = c.post("products", json=dict(code=code, name=n, kind=k, batch="DEMO-04"))
+    r = c.post("products", json=dict(code=code, name=n, kind=k, batch="DEMO-05"))
     assert r.status_code in (200, 409), r.text
     files = dict(
         image=(k + ".jpg", Path("samples/" + k + ".jpg").read_bytes()),

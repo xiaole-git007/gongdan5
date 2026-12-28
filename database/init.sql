@@ -3,3 +3,13 @@ CREATE TABLE IF NOT EXISTS tasks (id VARCHAR(36) PRIMARY KEY, product VARCHAR(48
 CREATE TABLE IF NOT EXISTS reviews (task VARCHAR(36) REFERENCES tasks(id), revision INTEGER NOT NULL, reviewer VARCHAR(60), opinion TEXT, action VARCHAR(40), stamp VARCHAR(36), PRIMARY KEY(task,revision));
 CREATE INDEX IF NOT EXISTS idx_created ON tasks(created);
 
+
+CREATE TABLE IF NOT EXISTS qc_events (
+    id VARCHAR(32) PRIMARY KEY, stamp VARCHAR(36) NOT NULL, kind VARCHAR(12) NOT NULL,
+    source VARCHAR(160) NOT NULL, task VARCHAR(64) NOT NULL, code INTEGER NOT NULL,
+    ms DOUBLE PRECISION NOT NULL, error VARCHAR(240) NOT NULL, name VARCHAR(120) NOT NULL,
+    version VARCHAR(160) NOT NULL, output VARCHAR(128) NOT NULL, method VARCHAR(16) NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_qc_stamp ON qc_events(stamp);
+CREATE INDEX IF NOT EXISTS idx_qc_events ON qc_events(kind, stamp);
+CREATE INDEX IF NOT EXISTS idx_qc_tasks ON qc_events(task);

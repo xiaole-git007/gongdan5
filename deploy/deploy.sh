@@ -12,4 +12,3 @@ for model in qwen3-vl:2b qwen3-embedding:0.6b; do docker compose exec -T ollama 
 docker compose up -d --no-build --wait --wait-timeout 360
 docker compose exec -T visual python -c 'import torch; assert torch.cuda.is_available();print(torch.cuda.get_device_name(),(torch.ones(4,device="cuda")*2).sum())'
 docker compose ps
-

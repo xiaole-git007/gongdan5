@@ -3,9 +3,9 @@
   <meta charset="utf-8" /><meta
     name="viewport"
     content="width=device-width,initial-scale=1"
-  /><title>工业质检 · 质量控制中心</title
+  /><title>工单 05 · 工业质检迭代工作台</title
   ><link rel="stylesheet" href="/style.css" />
-  <header>
+  <header hidden>
     <strong
       ><svg
         width="32"
@@ -18,19 +18,20 @@
         <path
           d="M12 4H4V12M20 4H28V12M4 20V28H12M28 20V28H20M8 16L14 22L24 10"
         /></svg
-      >工业质检</strong
+      >工业质检 <span class="edition">05</span></strong
     >
-    <nav>
-      <button class="active">检测工作台</button><button>产品档案</button
-      ><button>运行监控</button>
+    <nav aria-label="质检模块">
+      <button class="active" data-screen="monitor">运行监控</button>
+      <button data-screen="desk">检测工作台</button>
+      <button data-screen="products">产品档案</button>
     </nav>
     <span id="live">正在连接</span><button id="exit">退出</button>
   </header>
   <main hidden>
-    <section id="desk">
+    <section id="desk" hidden>
       <div class="row top">
         <div>
-          <small>工单 04　 /　教学验证环境</small>
+          <small>工单 05　 /　教学验证环境</small>
           <h1>多模态检测工作台</h1>
         </div>
         <div class="row">
@@ -63,20 +64,96 @@
       </div>
       <div id="catalog" class="cards"></div>
     </section>
-    <section id="monitor" hidden>
+    <section id="monitor">
       <div class="row top">
-        <h1>运行监控</h1>
-        <button id="poll" class="white">刷新状态</button>
+        <div>
+          <small class="overline">工单 05　/　系统运行</small>
+          <h1>运行监控</h1>
+        </div>
+        <div class="row controls">
+          <small id="updated" aria-live="polite">读取实时数据…</small>
+          <button class="white" id="poll">
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M20 5v6h-6M20 11a8 8 0 1 0-1 5" /></svg
+            >刷新状态
+          </button>
+          <button class="primary new">＋ 新建检测</button>
+        </div>
       </div>
-      <div id="systems"></div>
+      <p id="monitorError" class="notice" role="alert" hidden></p>
+      <div id="kpis" class="summary-grid"></div>
+      <div class="monitor-split">
+        <div class="card" id="systems">
+          <div class="row">
+            <h3>服务状态</h3>
+            <small id="systemMode"></small>
+          </div>
+          <div id="serviceList" class="service-grid"></div>
+          <div id="resource"></div>
+        </div>
+        <div class="card">
+          <div class="row">
+            <h3>模型推理耗时</h3>
+            <small>近 24 小时 · 毫秒</small>
+          </div>
+          <div id="latency" class="table-wrap"></div>
+        </div>
+      </div>
+      <div class="card logs">
+        <div class="row">
+          <div class="row">
+            <h3>运行记录</h3>
+            <div class="tabs" id="logTabs" role="group" aria-label="日志类型">
+              <button data-log="requests" class="chosen" aria-pressed="true">
+                接口调用
+              </button>
+              <button data-log="inferences" aria-pressed="false">
+                模型推理
+              </button>
+              <button data-log="exceptions" aria-pressed="false">
+                异常日志
+              </button>
+            </div>
+          </div>
+          <div class="row log-filter">
+            <small id="logTotal"></small>
+            <input
+              id="logQuery"
+              type="search"
+              placeholder="筛选任务、接口或关键词"
+              aria-label="筛选运行记录"
+            />
+          </div>
+        </div>
+        <div id="records" class="table-wrap"></div>
+        <small id="logRange"></small>
+      </div>
     </section>
   </main>
   <dialog id="login">
     <form id="auth">
-      <small>工单 04　/　质量控制中心</small>
-      <h2>登录检测工作台</h2>
-      <label>账号<input name="account" value="inspector" required /></label
-      ><label id="secret">口令<input type="password" name="secret" /></label>
+      <small class="overline">工业质检　 /　 工单 05</small>
+      <h2>质检迭代工作台</h2>
+      <label
+        >账号<input
+          name="account"
+          autocomplete="username"
+          value="inspector"
+          required /></label
+      ><label id="secret"
+        >口令<input
+          type="password"
+          name="secret"
+          autocomplete="current-password"
+      /></label>
       <p id="tip"></p>
       <button class="primary">进入系统 →</button>
     </form>
@@ -182,7 +259,8 @@
       <h2>检测证据</h2>
       <button class="close">关闭 ×</button>
     </div>
-    <img id="zoom" />
+    <img id="zoom" alt="放大查看原始证据" />
   </dialog>
   <script src="/app.js"></script>
+  <script src="/monitor.js"></script>
 </html>

@@ -1,4 +1,5 @@
 from .store import *
+from .monitor import event, elapsed
 from concurrent.futures import ThreadPoolExecutor
 import httpx, base64, traceback, hashlib
 from html import escape
@@ -9,7 +10,7 @@ workers = ThreadPoolExecutor(3)
 parallel = ThreadPoolExecutor(8)
 roles = ["visual-service", "audio-service", "fusion-service", "diagnosis-agent"]
 urls = {
-    r: os.getenv(r.split("-")[0].upper() + "_URL", "http://127.0.0.1:" + str(8401 + i))
+    r: os.getenv(r.split("-")[0].upper() + "_URL", "http://127.0.0.1:" + str(8501 + i))
     for i, r in enumerate(roles)
 }
 client = httpx.Client(trust_env=False)
@@ -42,7 +43,7 @@ def render(uid):
 
     v, a, m, f, d = [t[k] for k in ["visual", "audio", "measure", "fusion", "agent"]]
     body = f"""<!doctype html><meta charset=utf-8><title>质检报告 {uid}</title><style>body{{max-width:850px;margin:4% auto;padding:18px;font:16px/1.8 Microsoft YaHei,sans-serif;color:#153149}}h1,h2{{color:#006b66}}section{{border-top:2px solid #16877f;padding:12px;background:#eef7f6}}img{{max-width:47%;vertical-align:middle}}p{{overflow-wrap:anywhere}}</style>
- <small>工业智能质检　/　04　·　教学配对，禁止生产放行</small><h1>质量检验报告　{f['status']}</h1>
+ <small>工业智能质检　/　05　·　教学配对，禁止生产放行</small><h1>质量检验报告　{f['status']}</h1>
  <p>{uid}　{e(t['product'])}　{e(t['name'])}　批次 {e(t['batch'])}　{t['created']}</p>
  <section>{f['rule']}　{' / '.join(f['reasons'])}<br>{d['advice']}</section>
  <h2>检测证据</h2>{img('image')}{img('heat')}
@@ -76,15 +77,41 @@ def render(uid):
 
 
 def call(role, payload):
+    start, stamp = time.perf_counter(), now()
+    uid = payload["inspection_id"]
+    name = {
+        roles[0]: "YOLO11n" if payload.get("kind") == "pcb" else "ResNet50",
+        roles[1]: "Pump CNN × 2",
+        roles[2]: "规则融合",
+        roles[3]: "Qwen3-VL + RAG",
+    }[role]
     try:
         res = client.post(urls[role] + "/infer", json=payload, timeout=185)
         res.raise_for_status()
         result = res.json()
-        if result["inspection_id"] != payload["inspection_id"]:
-            raise ValueError()
+        if result["inspection_id"] != uid:
+            raise ValueError("返回任务不一致")
+        version = result["version"]
+        if result.get("review_policy"):
+            version += " · " + result["review_policy"]
+        if result.get("embedding"):
+            version += " + " + result["embedding"]
+        event("model", role, task=uid, stamp=stamp, name=name, version=version,
+              ms=result["ms"], output=result.get("status") or result.get("observation", "完成"))
         return result
     except Exception as ex:
-        raise RuntimeError(role + " 调用失败 · " + type(ex).__name__) from ex
+        if isinstance(ex, httpx.TimeoutException):
+            code, reason = 504, "模型推理超时"
+        elif isinstance(ex, httpx.HTTPStatusError):
+            code, reason = ex.response.status_code, "模型返回 HTTP " + str(ex.response.status_code)
+        elif isinstance(ex, httpx.TransportError):
+            code, reason = 503, "服务不可用"
+        else:
+            code, reason = 502, "推理响应无效"
+        error = reason + " · " + type(ex).__name__
+        event("model", role, task=uid, stamp=stamp, name=name, version="未返回",
+              ms=elapsed(start), code=code, error=error, output="失败")
+        raise RuntimeError(role + " 调用失败 · " + error) from ex
 
 
 def process(uid):
@@ -158,4 +185,6 @@ def process(uid):
             if isinstance(e, RuntimeError)
             else "证据或归档异常 · " + type(e).__name__
         )
+        if not isinstance(e, RuntimeError):
+            event("job", "backend", task=uid, code=500, error=data["error"])
         save("失败")

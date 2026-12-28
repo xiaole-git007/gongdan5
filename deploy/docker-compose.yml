@@ -1,6 +1,6 @@
-name: industrial-quality
+name: industrial-quality-05
 x-model: &model
-  image: iq-model:${RELEASE:-v1}
+  image: iq05-model:${RELEASE:-v1}
   build: {context: .., dockerfile: deploy/Dockerfile, target: model}
   volumes: ["../models:/app/models:ro"]
   command: ["uvicorn","services.server:app","--host","0.0.0.0","--port","8000"]
@@ -13,16 +13,16 @@ x-model: &model
     start_period: 60s
 services:
   frontend:
-    image: iq-web:${RELEASE:-v1}
+    image: iq05-web:${RELEASE:-v1}
     build: {context: .., dockerfile: deploy/Dockerfile, target: frontend}
-    ports: ["${BIND:-127.0.0.1}:8400:80"]
+    ports: ["${BIND:-127.0.0.1}:8500:80"]
     depends_on: {backend: {condition: service_healthy}}
     restart: unless-stopped
     healthcheck:
       test: ["CMD","wget","-qO-","http://127.0.0.1/health"]
       interval: 15s
   backend:
-    image: iq-api:${RELEASE:-v1}
+    image: iq05-api:${RELEASE:-v1}
     build: {context: .., dockerfile: deploy/Dockerfile, target: api}
     restart: unless-stopped
     healthcheck: *probe
@@ -36,6 +36,7 @@ services:
       REDIS: redis://redis:6379/0
       QC_PASSWORD: ${QC_PASSWORD:?missing}
       HTTPS: ${HTTPS:-0}
+      FRONTEND_URL: http://frontend/
       VISUAL_URL: http://visual:8000
       AUDIO_URL: http://audio:8000
       FUSION_URL: http://fusion:8000
@@ -97,7 +98,7 @@ services:
   grafana:
     image: grafana/grafana:11.6.0
     environment: {GF_SECURITY_ADMIN_PASSWORD: "${GRAFANA_PASSWORD:?missing}"}
-    ports: ["127.0.0.1:8409:3000"]
+    ports: ["127.0.0.1:8509:3000"]
     volumes: ["grafana:/var/lib/grafana","../monitoring/provisioning:/etc/grafana/provisioning:ro","../monitoring/grafana-dashboards:/dashboards:ro"]
     restart: unless-stopped
 volumes:

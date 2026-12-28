@@ -12,7 +12,7 @@ const $ = (s) => document.getElementById(s),
     '<b class="tag ' +
     (x === "NG" || x === "失败" || x === "异常"
       ? "bad"
-      : x === "正常" || x === "已完成" || x === "OK"
+      : x === "正常" || x === "已完成" || x === "已复核" || x === "OK"
         ? "good"
         : "") +
     '">' +
@@ -29,18 +29,19 @@ function warn(e) {
   let host = document.querySelector("dialog[open]") || document.body;
   let b = document.createElement("div");
   b.className = "msg";
+  b.setAttribute("role", "status");
   b.textContent = e.message || e;
   host.append(b);
   setTimeout(() => b.remove(), 4500);
 }
 window.onunhandledrejection = (e) => warn(e.reason);
-async function api(path, body) {
+async function api(path, body, signal) {
   let opt = body ? { method: "POST", body } : {};
   if (body && !(body instanceof FormData)) {
     opt.body = JSON.stringify(body);
     opt.headers = { "content-type": "application/json" };
   }
-  let r = await fetch("/api/" + path, opt);
+  let r = await fetch("/api/" + path, { ...opt, signal });
   if (r.status === 401 && !$("login").open) {
     location.reload();
     throw Error("登录已失效");
@@ -48,7 +49,9 @@ async function api(path, body) {
   if (!r.ok) {
     let x = await r.json().catch(() => ({}));
     throw Error(
-      typeof x.detail === "string" ? x.detail : "请检查输入或服务状态",
+      typeof x.detail === "string"
+        ? x.detail
+        : `请求失败（HTTP ${r.status}），请检查输入或服务状态`,
     );
   }
   return r.json();
@@ -66,12 +69,67 @@ function bind(id, fn) {
     }
   };
 }
-function tab(n) {
-  all("nav button").forEach((b, i) => b.classList.toggle("active", n === i));
-  ["desk", "products", "monitor"].forEach((id, i) => ($(id).hidden = n !== i));
-  if (n === 2) statusInfo();
+const screens = new Map();
+function registerScreen(id, title, onOpen) {
+  const button = document.createElement("button");
+  button.dataset.screen = id;
+  button.textContent = title;
+  document.querySelector('[data-screen="desk"]').before(button);
+  const section = document.createElement("section");
+  section.hidden = true;
+  section.id = id;
+  document.querySelector("main").appendChild(section);
+  screens.set(id, onOpen);
+  return section;
 }
-all("nav button").forEach((b, i) => (b.onclick = () => tab(i)));
+function tab(name, target) {
+  all("nav [data-screen]").forEach((b) => {
+    const selected = b.dataset.screen === name;
+    b.classList.toggle("active", selected);
+    if (selected) b.setAttribute("aria-current", "page");
+    else b.removeAttribute("aria-current");
+    $(b.dataset.screen).hidden = !selected;
+  });
+  all("main section[hidden] audio").forEach((audio) => audio.pause());
+  window.scrollTo(0, 0);
+  return screens.get(name)?.(target);
+}
+document.querySelector("nav").onclick = (event) => {
+  const b = event.target.closest("[data-screen]");
+  if (b && !b.classList.contains("active")) return tab(b.dataset.screen);
+};
+function gridTable(headings, entries, emptyMessage) {
+  if (!entries.length) return '<p class="empty">' + esc(emptyMessage) + "</p>";
+  const head = headings
+    .map((x) => '<th scope="col">' + esc(x) + "</th>")
+    .join("");
+  const body = entries
+    .map(
+      (cells) =>
+        "<tr>" +
+        cells.map((cell) => "<td>" + cell + "</td>").join("") +
+        "</tr>",
+    )
+    .join("");
+  return (
+    "<table><thead><tr>" +
+    head +
+    "</tr></thead><tbody>" +
+    body +
+    "</tbody></table>"
+  );
+}
+function showImage(image) {
+  $("zoom").src = image.src;
+  $("large").showModal();
+}
+function openTask(id) {
+  $("search").value = "";
+  $("filters").firstElementChild.click();
+  return tab("desk", id);
+}
+screens.set("desk", (uid) => load(uid || active));
+screens.set("products", () => catalog());
 all(".close").forEach((b) => (b.onclick = () => b.closest("dialog").close()));
 all(".add").forEach((b) => (b.onclick = () => $("product").showModal()));
 function job(code) {
@@ -105,10 +163,10 @@ bind("create", async (f) => {
   job(p.code);
 });
 async function sample(field, name) {
+  const result = await fetch("/api/sample/" + name);
+  if (!result.ok) throw Error("教学样本读取失败");
   let dt = new DataTransfer();
-  dt.items.add(
-    new File([await (await fetch("/api/sample/" + name)).blob()], name),
-  );
+  dt.items.add(new File([await result.blob()], name));
   $("submit").elements[field].files = dt.files;
 }
 $("demo").onclick = async () => {
@@ -130,10 +188,7 @@ $("calib").onclick = () => {
 bind("submit", async (f) => {
   if (!f.get("gauge").size) f.delete("gauge");
   let t = await api("tasks", f);
-  tab(0);
-  $("search").value = "";
-  $("filters").firstElementChild.click();
-  await load(t.inspection_id);
+  await openTask(t.inspection_id);
 });
 bind("save", async (f) => {
   await api("tasks/" + current.id + "/review", {
@@ -194,10 +249,11 @@ async function load(uid) {
   active = uid || rows.find((x) => x.batch !== "PERF-10")?.id || rows[0]?.id;
   list();
   if (!active) {
+    $("rail").replaceChildren();
     $("detail").innerHTML = '<div class="card">请先建档并新建检测任务。</div>';
     return;
   }
-  let t = await api("tasks/" + active);
+  let t = await api("tasks/" + encodeURIComponent(active));
   if (id !== request) return;
   current = t;
   let v = t.visual,
@@ -205,7 +261,7 @@ async function load(uid) {
     d = t.agent,
     f = t.fusion,
     m = t.measure,
-    base = "/api/tasks/" + t.id + "/files/",
+    base = "/api/tasks/" + encodeURIComponent(t.id) + "/files/",
     ok = t.state === "已完成";
   $("detail").innerHTML =
     `<div class="card hero"><div class="row"><h2>${esc(t.name)}　${tag(f?.status || t.state)}</h2>${ok ? '<a href="' + base + 'report">下载报告 ↓</a>' : ""}</div><p>${t.id}　/　${esc(t.batch)}　/　${when(t.created)}</p><div class="row"><b>${esc(f?.rule || t.state)}</b><span>${t.elapsed ?? 0} s</span></div>${f?.reasons.length ? '<div class="alert">' + esc(f.reasons.join(" · ")) + "　｜　需人工核验</div>" : ""}${t.error ? "<p>" + esc(t.error) + '</p><button id="retry">重试任务</button>' : ""}</div>
@@ -230,14 +286,13 @@ async function load(uid) {
       await api("tasks/" + t.id + "/retry", {});
       load(t.id);
     };
-  all("article img").forEach(
-    (im) =>
-      (im.onclick = () => {
-        $("zoom").src = im.src;
-        $("large").showModal();
-      }),
-  );
-  if (!ok && !t.error) refresh = setTimeout(() => load(t.id), 1600);
+  all("#detail img").forEach((im) => (im.onclick = () => showImage(im)));
+  if (ok)
+    document.dispatchEvent(
+      new CustomEvent("inspection:complete", { detail: t }),
+    );
+  if (!ok && !t.error && !$("desk").hidden)
+    refresh = setTimeout(() => load(t.id), 1600);
 }
 function trace(t) {
   return (
@@ -256,81 +311,27 @@ function trace(t) {
     "</div>"
   );
 }
-async function statusInfo() {
-  let s = await api("status"),
-    g = s.gpu;
-  $("live").textContent =
-    "●　模型服务 " + s.services.filter((x) => x.ready).length + " / 4";
-  $("gpu").innerHTML =
-    "<small>" +
-    s.mode +
-    " · " +
-    s.storage +
-    "</small>" +
-    (g
-      ? "<p>" +
-        esc(g.name) +
-        '</p><progress max="' +
-        g.total +
-        '" value="' +
-        g.used +
-        '"></progress><small>显存 ' +
-        g.used +
-        " / " +
-        g.total +
-        " MiB</small>"
-      : "<p>GPU 遥测未接入</p>");
-  $("systems").innerHTML =
-    '<div class="cards">' +
-    s.services
-      .map(
-        (x) =>
-          '<div class="card"><h3>' +
-          esc(x.service) +
-          "</h3><p>" +
-          tag(x.ready ? "正常" : "异常") +
-          "　" +
-          esc(x.device) +
-          "</p></div>",
-      )
-      .join("") +
-    '</div><div class="card"><h3>资源与存储</h3>' +
-    $("gpu").innerHTML +
-    "<p>GPU 利用率 " +
-    (g ? g.util + "%" : "未知") +
-    "　·　任务总数 " +
-    rows.length +
-    "　·　失败 " +
-    rows.filter((t) => t.state === "失败").length +
-    "</p></div>";
-}
-$("poll").onclick = statusInfo;
 $("exit").onclick = async () => {
   await api("logout", {});
   location.reload();
 };
-async function start() {
+function start() {
+  document.querySelector("header").hidden = false;
   document.querySelector("main").hidden = false;
-  await Promise.all([catalog(), load(), statusInfo()]);
-  setInterval(
-    () =>
-      statusInfo().catch(() => {
-        $("live").textContent = "连接中断";
-      }),
-    20000,
-  );
+  catalog().catch(warn);
+  tab("monitor");
 }
 bind("auth", async (f) => {
   await api("login", f);
   await start();
 });
 $("login").oncancel = (e) => e.preventDefault();
-(async () => {
+window.addEventListener("DOMContentLoaded", async () => {
   let m = await api("mode");
   $("secret").hidden = m.local;
   $("tip").textContent = m.local
     ? "本机演示账号，仅限回环地址。"
     : "请使用内网质检账号登录。";
-  if ((await fetch("/api/products")).ok) start();
+  if (m.authenticated) start();
   else $("login").showModal();
-})();
+});

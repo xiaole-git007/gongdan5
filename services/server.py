@@ -12,7 +12,7 @@ calls = errors = seconds = 0
 @app.get("/health")
 def health():
     return dict(
-        service=role,
+        service=role, edition="QC05", pid=os.getpid(),
         device=impl.get("device", "cpu"),
         ready=impl.get("ready", lambda: True)(),
     )
