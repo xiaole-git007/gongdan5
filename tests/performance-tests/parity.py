@@ -21,17 +21,17 @@ for uid in ["D04_04029", "D04_03101", "D04_04028", "D04_03068", "D04_03076", "D0
     )
     if uid == "D05_00000":
         assert "D05 外域复核" in new["reasons"]
-    diff = abs(old["anomaly_score"] - new["score"])
+    diff = abs(old["anomaly_score"] - new["base_score"])
     rows.append(
         dict(
             uid=uid,
             original=old["anomaly_score"],
-            onnx=new["score"],
+            onnx=new["base_score"],
             delta=diff,
             old_review=old["manual_review"],
             new_review=bool(new["reasons"]),
         )
     )
     print(rows[-1])
-    assert diff < 0.001 and old["manual_review"] == bool(new["reasons"])
+    assert diff < 0.001 and old["manual_review"] == bool([r for r in new["reasons"] if "补判" not in r])
 Path("docs/parity.json").write_text(json.dumps(rows, indent=2))

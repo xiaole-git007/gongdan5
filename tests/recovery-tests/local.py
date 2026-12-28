@@ -31,7 +31,7 @@ with TestClient(app) as c:
         n,
         uid,
     )
-    for rev in ("HEAD", "0ec707e"):
+    for rev in ("HEAD", "9bb5ea2"):
         with zipfile.ZipFile(
             io.BytesIO(
                 subprocess.check_output(
@@ -43,6 +43,7 @@ with TestClient(app) as c:
                         "backend",
                         "frontend",
                         "database",
+                        *(["badcases"] if rev=="HEAD" else []),
                     ]
                 )
             )

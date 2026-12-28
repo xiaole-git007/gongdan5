@@ -1,0 +1,3577 @@
+[
+ {
+  "sample": "D03_00633",
+  "nearest": "D03_05151",
+  "correlation": 0.999930739402771
+ },
+ {
+  "sample": "D03_00179",
+  "nearest": "D03_02435",
+  "correlation": 0.9998879432678223
+ },
+ {
+  "sample": "D03_00201",
+  "nearest": "D03_02344",
+  "correlation": 0.9998486042022705
+ },
+ {
+  "sample": "D03_00690",
+  "nearest": "D03_05945",
+  "correlation": 0.9998469352722168
+ },
+ {
+  "sample": "D03_00701",
+  "nearest": "D03_04598",
+  "correlation": 0.9997525215148926
+ },
+ {
+  "sample": "D03_00304",
+  "nearest": "D03_04383",
+  "correlation": 0.999683678150177
+ },
+ {
+  "sample": "D03_00352",
+  "nearest": "D03_01593",
+  "correlation": 0.9996159076690674
+ },
+ {
+  "sample": "D03_00325",
+  "nearest": "D03_02733",
+  "correlation": 0.9995511770248413
+ },
+ {
+  "sample": "D03_00634",
+  "nearest": "D03_06566",
+  "correlation": 0.9994772672653198
+ },
+ {
+  "sample": "D03_00262",
+  "nearest": "D03_00984",
+  "correlation": 0.9994298815727234
+ },
+ {
+  "sample": "D03_00534",
+  "nearest": "D03_04914",
+  "correlation": 0.9994215965270996
+ },
+ {
+  "sample": "D03_00227",
+  "nearest": "D03_01373",
+  "correlation": 0.9993528723716736
+ },
+ {
+  "sample": "D03_00623",
+  "nearest": "D03_07146",
+  "correlation": 0.9992864727973938
+ },
+ {
+  "sample": "D03_00473",
+  "nearest": "D03_06425",
+  "correlation": 0.9992536902427673
+ },
+ {
+  "sample": "D03_00625",
+  "nearest": "D03_05234",
+  "correlation": 0.9992334246635437
+ },
+ {
+  "sample": "D03_00441",
+  "nearest": "D03_02064",
+  "correlation": 0.9992249608039856
+ },
+ {
+  "sample": "D03_00583",
+  "nearest": "D03_04819",
+  "correlation": 0.9992097616195679
+ },
+ {
+  "sample": "D03_00531",
+  "nearest": "D03_04987",
+  "correlation": 0.9990492463111877
+ },
+ {
+  "sample": "D03_00493",
+  "nearest": "D03_04555",
+  "correlation": 0.9990215301513672
+ },
+ {
+  "sample": "D03_00485",
+  "nearest": "D03_06654",
+  "correlation": 0.9989999532699585
+ },
+ {
+  "sample": "D03_00678",
+  "nearest": "D03_07080",
+  "correlation": 0.998957633972168
+ },
+ {
+  "sample": "D03_00632",
+  "nearest": "D03_04754",
+  "correlation": 0.9989274740219116
+ },
+ {
+  "sample": "D03_00329",
+  "nearest": "D03_00989",
+  "correlation": 0.9989107251167297
+ },
+ {
+  "sample": "D03_00189",
+  "nearest": "D03_02892",
+  "correlation": 0.9988710880279541
+ },
+ {
+  "sample": "D03_00471",
+  "nearest": "D03_05405",
+  "correlation": 0.9988279342651367
+ },
+ {
+  "sample": "D03_00438",
+  "nearest": "D03_02064",
+  "correlation": 0.9988195300102234
+ },
+ {
+  "sample": "D03_00346",
+  "nearest": "D03_03977",
+  "correlation": 0.9987780451774597
+ },
+ {
+  "sample": "D03_00699",
+  "nearest": "D03_06751",
+  "correlation": 0.9986981153488159
+ },
+ {
+  "sample": "D03_00598",
+  "nearest": "D03_07063",
+  "correlation": 0.998672366142273
+ },
+ {
+  "sample": "D03_00683",
+  "nearest": "D03_05276",
+  "correlation": 0.998651385307312
+ },
+ {
+  "sample": "D03_00455",
+  "nearest": "D03_05591",
+  "correlation": 0.9985643029212952
+ },
+ {
+  "sample": "D03_00530",
+  "nearest": "D03_06576",
+  "correlation": 0.9985228180885315
+ },
+ {
+  "sample": "D03_00284",
+  "nearest": "D03_02510",
+  "correlation": 0.9985026121139526
+ },
+ {
+  "sample": "D03_00544",
+  "nearest": "D03_05025",
+  "correlation": 0.9984268546104431
+ },
+ {
+  "sample": "D03_00564",
+  "nearest": "D03_05966",
+  "correlation": 0.9983881115913391
+ },
+ {
+  "sample": "D03_00402",
+  "nearest": "D03_02801",
+  "correlation": 0.9983024001121521
+ },
+ {
+  "sample": "D03_00684",
+  "nearest": "D03_06700",
+  "correlation": 0.9982566833496094
+ },
+ {
+  "sample": "D03_00470",
+  "nearest": "D03_05859",
+  "correlation": 0.9982554912567139
+ },
+ {
+  "sample": "D03_00657",
+  "nearest": "D03_06870",
+  "correlation": 0.9982237219810486
+ },
+ {
+  "sample": "D03_00456",
+  "nearest": "D03_07065",
+  "correlation": 0.9982023239135742
+ },
+ {
+  "sample": "D03_00364",
+  "nearest": "D03_02617",
+  "correlation": 0.9981613755226135
+ },
+ {
+  "sample": "D03_00647",
+  "nearest": "D03_05904",
+  "correlation": 0.9981154203414917
+ },
+ {
+  "sample": "D03_00579",
+  "nearest": "D03_05328",
+  "correlation": 0.9980433583259583
+ },
+ {
+  "sample": "D03_00480",
+  "nearest": "D03_06332",
+  "correlation": 0.998022198677063
+ },
+ {
+  "sample": "D03_00688",
+  "nearest": "D03_06612",
+  "correlation": 0.9979589581489563
+ },
+ {
+  "sample": "D03_00710",
+  "nearest": "D03_05381",
+  "correlation": 0.9979143738746643
+ },
+ {
+  "sample": "D03_00713",
+  "nearest": "D03_04855",
+  "correlation": 0.9979131817817688
+ },
+ {
+  "sample": "D03_00432",
+  "nearest": "D03_03188",
+  "correlation": 0.9979124665260315
+ },
+ {
+  "sample": "D03_00236",
+  "nearest": "D03_03031",
+  "correlation": 0.997893750667572
+ },
+ {
+  "sample": "D03_00540",
+  "nearest": "D03_05235",
+  "correlation": 0.9977648258209229
+ },
+ {
+  "sample": "D03_00497",
+  "nearest": "D03_06869",
+  "correlation": 0.9977502822875977
+ },
+ {
+  "sample": "D03_00532",
+  "nearest": "D03_04676",
+  "correlation": 0.9977331757545471
+ },
+ {
+  "sample": "D03_00482",
+  "nearest": "D03_05636",
+  "correlation": 0.9977245926856995
+ },
+ {
+  "sample": "D03_00587",
+  "nearest": "D03_04644",
+  "correlation": 0.9977181553840637
+ },
+ {
+  "sample": "D03_00616",
+  "nearest": "D03_05014",
+  "correlation": 0.997694730758667
+ },
+ {
+  "sample": "D03_00644",
+  "nearest": "D03_06577",
+  "correlation": 0.9976784586906433
+ },
+ {
+  "sample": "D03_00490",
+  "nearest": "D03_04820",
+  "correlation": 0.9976650476455688
+ },
+ {
+  "sample": "D03_00204",
+  "nearest": "D03_04337",
+  "correlation": 0.9976503849029541
+ },
+ {
+  "sample": "D03_00142",
+  "nearest": "D03_04264",
+  "correlation": 0.9974982738494873
+ },
+ {
+  "sample": "D03_00640",
+  "nearest": "D03_06429",
+  "correlation": 0.9973318576812744
+ },
+ {
+  "sample": "D03_00483",
+  "nearest": "D03_06453",
+  "correlation": 0.9972806572914124
+ },
+ {
+  "sample": "D03_00641",
+  "nearest": "D03_06184",
+  "correlation": 0.9972780346870422
+ },
+ {
+  "sample": "D03_00026",
+  "nearest": "D03_03388",
+  "correlation": 0.9972215294837952
+ },
+ {
+  "sample": "D03_00521",
+  "nearest": "D03_06113",
+  "correlation": 0.9972038865089417
+ },
+ {
+  "sample": "D03_00693",
+  "nearest": "D03_06649",
+  "correlation": 0.9971747398376465
+ },
+ {
+  "sample": "D03_00019",
+  "nearest": "D03_01183",
+  "correlation": 0.9970929026603699
+ },
+ {
+  "sample": "D03_00671",
+  "nearest": "D03_05089",
+  "correlation": 0.9970569014549255
+ },
+ {
+  "sample": "D03_00454",
+  "nearest": "D03_05273",
+  "correlation": 0.997025191783905
+ },
+ {
+  "sample": "D03_00065",
+  "nearest": "D03_03441",
+  "correlation": 0.9970201849937439
+ },
+ {
+  "sample": "D03_00506",
+  "nearest": "D03_05469",
+  "correlation": 0.9969968795776367
+ },
+ {
+  "sample": "D03_00290",
+  "nearest": "D03_01629",
+  "correlation": 0.9969902038574219
+ },
+ {
+  "sample": "D03_00603",
+  "nearest": "D03_06007",
+  "correlation": 0.9968318939208984
+ },
+ {
+  "sample": "D03_00014",
+  "nearest": "D03_01228",
+  "correlation": 0.9968218803405762
+ },
+ {
+  "sample": "D03_00695",
+  "nearest": "D03_06008",
+  "correlation": 0.9966934323310852
+ },
+ {
+  "sample": "D03_00668",
+  "nearest": "D03_07095",
+  "correlation": 0.9966424703598022
+ },
+ {
+  "sample": "D03_00551",
+  "nearest": "D03_05845",
+  "correlation": 0.9966347217559814
+ },
+ {
+  "sample": "D03_00612",
+  "nearest": "D03_04997",
+  "correlation": 0.996616542339325
+ },
+ {
+  "sample": "D03_00525",
+  "nearest": "D03_06229",
+  "correlation": 0.9964471459388733
+ },
+ {
+  "sample": "D03_00315",
+  "nearest": "D03_02944",
+  "correlation": 0.9964070320129395
+ },
+ {
+  "sample": "D03_00468",
+  "nearest": "D03_06166",
+  "correlation": 0.996372401714325
+ },
+ {
+  "sample": "D03_00654",
+  "nearest": "D03_05931",
+  "correlation": 0.9963621497154236
+ },
+ {
+  "sample": "D03_00648",
+  "nearest": "D03_04529",
+  "correlation": 0.996333122253418
+ },
+ {
+  "sample": "D03_00153",
+  "nearest": "D03_02839",
+  "correlation": 0.9963195323944092
+ },
+ {
+  "sample": "D03_00512",
+  "nearest": "D03_04710",
+  "correlation": 0.996316134929657
+ },
+ {
+  "sample": "D03_00535",
+  "nearest": "D03_05596",
+  "correlation": 0.9962363243103027
+ },
+ {
+  "sample": "D03_00049",
+  "nearest": "D03_02999",
+  "correlation": 0.9961220622062683
+ },
+ {
+  "sample": "D03_00040",
+  "nearest": "D03_00962",
+  "correlation": 0.9960427284240723
+ },
+ {
+  "sample": "D03_00529",
+  "nearest": "D03_06870",
+  "correlation": 0.995904266834259
+ },
+ {
+  "sample": "D03_00536",
+  "nearest": "D03_04750",
+  "correlation": 0.9958334565162659
+ },
+ {
+  "sample": "D03_00697",
+  "nearest": "D03_05076",
+  "correlation": 0.9957484006881714
+ },
+ {
+  "sample": "D03_00566",
+  "nearest": "D03_04567",
+  "correlation": 0.9957427978515625
+ },
+ {
+  "sample": "D03_00628",
+  "nearest": "D03_07098",
+  "correlation": 0.9957244992256165
+ },
+ {
+  "sample": "D03_00005",
+  "nearest": "D03_04369",
+  "correlation": 0.9956716895103455
+ },
+ {
+  "sample": "D03_00599",
+  "nearest": "D03_06761",
+  "correlation": 0.9956591725349426
+ },
+ {
+  "sample": "D03_00467",
+  "nearest": "D03_04569",
+  "correlation": 0.9956591129302979
+ },
+ {
+  "sample": "D03_00577",
+  "nearest": "D03_05361",
+  "correlation": 0.9956560134887695
+ },
+ {
+  "sample": "D03_00626",
+  "nearest": "D03_05643",
+  "correlation": 0.9956012964248657
+ },
+ {
+  "sample": "D03_00575",
+  "nearest": "D03_05909",
+  "correlation": 0.9955418705940247
+ },
+ {
+  "sample": "D03_00554",
+  "nearest": "D03_07069",
+  "correlation": 0.9955390095710754
+ },
+ {
+  "sample": "D03_00618",
+  "nearest": "D03_05320",
+  "correlation": 0.9955093264579773
+ },
+ {
+  "sample": "D03_00559",
+  "nearest": "D03_06707",
+  "correlation": 0.9954463839530945
+ },
+ {
+  "sample": "D03_00458",
+  "nearest": "D03_06362",
+  "correlation": 0.9954453706741333
+ },
+ {
+  "sample": "D03_00571",
+  "nearest": "D03_06199",
+  "correlation": 0.9953504800796509
+ },
+ {
+  "sample": "D03_00444",
+  "nearest": "D03_01011",
+  "correlation": 0.9953129887580872
+ },
+ {
+  "sample": "D03_00181",
+  "nearest": "D03_01232",
+  "correlation": 0.9952793121337891
+ },
+ {
+  "sample": "D03_00355",
+  "nearest": "D03_01577",
+  "correlation": 0.9952731728553772
+ },
+ {
+  "sample": "D03_00665",
+  "nearest": "D03_06237",
+  "correlation": 0.9952322840690613
+ },
+ {
+  "sample": "D03_00463",
+  "nearest": "D03_07078",
+  "correlation": 0.9952272772789001
+ },
+ {
+  "sample": "D03_00503",
+  "nearest": "D03_06385",
+  "correlation": 0.9951996803283691
+ },
+ {
+  "sample": "D03_00460",
+  "nearest": "D03_05675",
+  "correlation": 0.9951932430267334
+ },
+ {
+  "sample": "D03_00685",
+  "nearest": "D03_04764",
+  "correlation": 0.9951520562171936
+ },
+ {
+  "sample": "D03_00491",
+  "nearest": "D03_05840",
+  "correlation": 0.9951339960098267
+ },
+ {
+  "sample": "D03_00500",
+  "nearest": "D03_05904",
+  "correlation": 0.9950504899024963
+ },
+ {
+  "sample": "D03_00507",
+  "nearest": "D03_06133",
+  "correlation": 0.9950365424156189
+ },
+ {
+  "sample": "D03_00127",
+  "nearest": "D03_01299",
+  "correlation": 0.9950148463249207
+ },
+ {
+  "sample": "D03_00034",
+  "nearest": "D03_02736",
+  "correlation": 0.9949507117271423
+ },
+ {
+  "sample": "D03_00679",
+  "nearest": "D03_06716",
+  "correlation": 0.9948621392250061
+ },
+ {
+  "sample": "D03_00110",
+  "nearest": "D03_02942",
+  "correlation": 0.9947741627693176
+ },
+ {
+  "sample": "D03_00692",
+  "nearest": "D03_04934",
+  "correlation": 0.9947453141212463
+ },
+ {
+  "sample": "D03_00475",
+  "nearest": "D03_05858",
+  "correlation": 0.9947410821914673
+ },
+ {
+  "sample": "D03_00163",
+  "nearest": "D03_03034",
+  "correlation": 0.9946204423904419
+ },
+ {
+  "sample": "D03_00704",
+  "nearest": "D03_06998",
+  "correlation": 0.9946030378341675
+ },
+ {
+  "sample": "D03_00081",
+  "nearest": "D03_04425",
+  "correlation": 0.9945730566978455
+ },
+ {
+  "sample": "D03_00696",
+  "nearest": "D03_06849",
+  "correlation": 0.9945144653320312
+ },
+ {
+  "sample": "D03_00542",
+  "nearest": "D03_07125",
+  "correlation": 0.9944977164268494
+ },
+ {
+  "sample": "D03_00708",
+  "nearest": "D03_04645",
+  "correlation": 0.9944816827774048
+ },
+ {
+  "sample": "D03_00670",
+  "nearest": "D03_05773",
+  "correlation": 0.9944634437561035
+ },
+ {
+  "sample": "D03_00504",
+  "nearest": "D03_04835",
+  "correlation": 0.9944536089897156
+ },
+ {
+  "sample": "D03_00516",
+  "nearest": "D03_05094",
+  "correlation": 0.9944064021110535
+ },
+ {
+  "sample": "D03_00639",
+  "nearest": "D03_06906",
+  "correlation": 0.9943975806236267
+ },
+ {
+  "sample": "D03_00283",
+  "nearest": "D03_01823",
+  "correlation": 0.9943938851356506
+ },
+ {
+  "sample": "D03_00515",
+  "nearest": "D03_04615",
+  "correlation": 0.9942895174026489
+ },
+ {
+  "sample": "D03_00621",
+  "nearest": "D03_05177",
+  "correlation": 0.9942648410797119
+ },
+ {
+  "sample": "D03_00240",
+  "nearest": "D03_03306",
+  "correlation": 0.9942637085914612
+ },
+ {
+  "sample": "D03_00620",
+  "nearest": "D03_05270",
+  "correlation": 0.9942402839660645
+ },
+ {
+  "sample": "D03_00477",
+  "nearest": "D03_06328",
+  "correlation": 0.9942377209663391
+ },
+ {
+  "sample": "D03_00573",
+  "nearest": "D03_06156",
+  "correlation": 0.9942176342010498
+ },
+ {
+  "sample": "D03_00661",
+  "nearest": "D03_04704",
+  "correlation": 0.9941621422767639
+ },
+ {
+  "sample": "D03_00363",
+  "nearest": "D03_03497",
+  "correlation": 0.9941452741622925
+ },
+ {
+  "sample": "D03_00712",
+  "nearest": "D03_05282",
+  "correlation": 0.9941186308860779
+ },
+ {
+  "sample": "D03_00637",
+  "nearest": "D03_04750",
+  "correlation": 0.9941094517707825
+ },
+ {
+  "sample": "D03_00706",
+  "nearest": "D03_06834",
+  "correlation": 0.993996798992157
+ },
+ {
+  "sample": "D03_00549",
+  "nearest": "D03_06284",
+  "correlation": 0.9939893484115601
+ },
+ {
+  "sample": "D03_00537",
+  "nearest": "D03_04879",
+  "correlation": 0.9938561320304871
+ },
+ {
+  "sample": "D03_00464",
+  "nearest": "D03_06879",
+  "correlation": 0.9937804937362671
+ },
+ {
+  "sample": "D03_00247",
+  "nearest": "D03_01462",
+  "correlation": 0.9937220215797424
+ },
+ {
+  "sample": "D03_00614",
+  "nearest": "D03_06596",
+  "correlation": 0.9936848878860474
+ },
+ {
+  "sample": "D03_00520",
+  "nearest": "D03_07267",
+  "correlation": 0.9935919046401978
+ },
+ {
+  "sample": "D03_00591",
+  "nearest": "D03_04772",
+  "correlation": 0.9935544729232788
+ },
+ {
+  "sample": "D03_00557",
+  "nearest": "D03_06383",
+  "correlation": 0.9935315847396851
+ },
+ {
+  "sample": "D03_00578",
+  "nearest": "D03_04587",
+  "correlation": 0.9935133457183838
+ },
+ {
+  "sample": "D03_00698",
+  "nearest": "D03_04539",
+  "correlation": 0.9935029149055481
+ },
+ {
+  "sample": "D03_00008",
+  "nearest": "D03_03350",
+  "correlation": 0.993497371673584
+ },
+ {
+  "sample": "D03_00385",
+  "nearest": "D03_03346",
+  "correlation": 0.9934970140457153
+ },
+ {
+  "sample": "D03_00714",
+  "nearest": "D03_06737",
+  "correlation": 0.9934347867965698
+ },
+ {
+  "sample": "D03_00689",
+  "nearest": "D03_04542",
+  "correlation": 0.9934139847755432
+ },
+ {
+  "sample": "D03_00676",
+  "nearest": "D03_05859",
+  "correlation": 0.9933760762214661
+ },
+ {
+  "sample": "D03_00605",
+  "nearest": "D03_07044",
+  "correlation": 0.9933610558509827
+ },
+ {
+  "sample": "D03_00610",
+  "nearest": "D03_04866",
+  "correlation": 0.9932501316070557
+ },
+ {
+  "sample": "D03_00576",
+  "nearest": "D03_04599",
+  "correlation": 0.9932397603988647
+ },
+ {
+  "sample": "D03_00488",
+  "nearest": "D03_07011",
+  "correlation": 0.9931474924087524
+ },
+ {
+  "sample": "D03_00677",
+  "nearest": "D03_06385",
+  "correlation": 0.9930464029312134
+ },
+ {
+  "sample": "D03_00032",
+  "nearest": "D03_00820",
+  "correlation": 0.9929288029670715
+ },
+ {
+  "sample": "D03_00666",
+  "nearest": "D03_06823",
+  "correlation": 0.9929283857345581
+ },
+ {
+  "sample": "D03_00558",
+  "nearest": "D03_06770",
+  "correlation": 0.9929224252700806
+ },
+ {
+  "sample": "D03_00427",
+  "nearest": "D03_01717",
+  "correlation": 0.9928537011146545
+ },
+ {
+  "sample": "D03_00076",
+  "nearest": "D03_00894",
+  "correlation": 0.9927738308906555
+ },
+ {
+  "sample": "D03_00472",
+  "nearest": "D03_05209",
+  "correlation": 0.992708146572113
+ },
+ {
+  "sample": "D03_00266",
+  "nearest": "D03_02212",
+  "correlation": 0.9927023649215698
+ },
+ {
+  "sample": "D03_00622",
+  "nearest": "D03_04476",
+  "correlation": 0.9926928281784058
+ },
+ {
+  "sample": "D03_00156",
+  "nearest": "D03_03977",
+  "correlation": 0.992576003074646
+ },
+ {
+  "sample": "D03_00602",
+  "nearest": "D03_04962",
+  "correlation": 0.9924103021621704
+ },
+ {
+  "sample": "D03_00613",
+  "nearest": "D03_05797",
+  "correlation": 0.9923987984657288
+ },
+ {
+  "sample": "D03_00649",
+  "nearest": "D03_06399",
+  "correlation": 0.9922569990158081
+ },
+ {
+  "sample": "D03_00171",
+  "nearest": "D03_04456",
+  "correlation": 0.9922047853469849
+ },
+ {
+  "sample": "D03_00135",
+  "nearest": "D03_01753",
+  "correlation": 0.9921672940254211
+ },
+ {
+  "sample": "D03_00674",
+  "nearest": "D03_05249",
+  "correlation": 0.9921417832374573
+ },
+ {
+  "sample": "D03_00624",
+  "nearest": "D03_05649",
+  "correlation": 0.9921084642410278
+ },
+ {
+  "sample": "D03_00646",
+  "nearest": "D03_04968",
+  "correlation": 0.9920746684074402
+ },
+ {
+  "sample": "D03_00433",
+  "nearest": "D03_02613",
+  "correlation": 0.9920457005500793
+ },
+ {
+  "sample": "D03_00239",
+  "nearest": "D03_02254",
+  "correlation": 0.9920302033424377
+ },
+ {
+  "sample": "D03_00627",
+  "nearest": "D03_06337",
+  "correlation": 0.9916181564331055
+ },
+ {
+  "sample": "D03_00486",
+  "nearest": "D03_05716",
+  "correlation": 0.9916056990623474
+ },
+ {
+  "sample": "D03_00652",
+  "nearest": "D03_05725",
+  "correlation": 0.9915287494659424
+ },
+ {
+  "sample": "D03_00570",
+  "nearest": "D03_04823",
+  "correlation": 0.9914703369140625
+ },
+ {
+  "sample": "D03_00469",
+  "nearest": "D03_06332",
+  "correlation": 0.9913861751556396
+ },
+ {
+  "sample": "D03_00631",
+  "nearest": "D03_06077",
+  "correlation": 0.9913212656974792
+ },
+ {
+  "sample": "D03_00588",
+  "nearest": "D03_04686",
+  "correlation": 0.9913078546524048
+ },
+ {
+  "sample": "D03_00659",
+  "nearest": "D03_04899",
+  "correlation": 0.9912802577018738
+ },
+ {
+  "sample": "D03_00169",
+  "nearest": "D03_03822",
+  "correlation": 0.991197407245636
+ },
+ {
+  "sample": "D03_00416",
+  "nearest": "D03_02731",
+  "correlation": 0.991152822971344
+ },
+ {
+  "sample": "D03_00563",
+  "nearest": "D03_05314",
+  "correlation": 0.9911246299743652
+ },
+ {
+  "sample": "D03_00660",
+  "nearest": "D03_06514",
+  "correlation": 0.9910790920257568
+ },
+ {
+  "sample": "D03_00703",
+  "nearest": "D03_06635",
+  "correlation": 0.9910717010498047
+ },
+ {
+  "sample": "D03_00359",
+  "nearest": "D03_01023",
+  "correlation": 0.9909905195236206
+ },
+ {
+  "sample": "D03_00541",
+  "nearest": "D03_06398",
+  "correlation": 0.9909756183624268
+ },
+ {
+  "sample": "D03_00527",
+  "nearest": "D03_06092",
+  "correlation": 0.9909241795539856
+ },
+ {
+  "sample": "D03_00561",
+  "nearest": "D03_05240",
+  "correlation": 0.9908550977706909
+ },
+ {
+  "sample": "D03_00505",
+  "nearest": "D03_06938",
+  "correlation": 0.9908463954925537
+ },
+ {
+  "sample": "D03_00691",
+  "nearest": "D03_06780",
+  "correlation": 0.9908092617988586
+ },
+ {
+  "sample": "D03_00514",
+  "nearest": "D03_06208",
+  "correlation": 0.9907851219177246
+ },
+ {
+  "sample": "D03_00423",
+  "nearest": "D03_01472",
+  "correlation": 0.9906677603721619
+ },
+ {
+  "sample": "D03_00225",
+  "nearest": "D03_00783",
+  "correlation": 0.990632951259613
+ },
+ {
+  "sample": "D03_00651",
+  "nearest": "D03_05948",
+  "correlation": 0.9905514717102051
+ },
+ {
+  "sample": "D03_00328",
+  "nearest": "D03_02593",
+  "correlation": 0.99049973487854
+ },
+ {
+  "sample": "D03_00007",
+  "nearest": "D03_04312",
+  "correlation": 0.9904758930206299
+ },
+ {
+  "sample": "D03_00552",
+  "nearest": "D03_05433",
+  "correlation": 0.9904432892799377
+ },
+ {
+  "sample": "D03_00606",
+  "nearest": "D03_04605",
+  "correlation": 0.9903882145881653
+ },
+ {
+  "sample": "D03_00681",
+  "nearest": "D03_06938",
+  "correlation": 0.9903479814529419
+ },
+ {
+  "sample": "D03_00543",
+  "nearest": "D03_04513",
+  "correlation": 0.9902779459953308
+ },
+ {
+  "sample": "D03_00006",
+  "nearest": "D03_03187",
+  "correlation": 0.9902413487434387
+ },
+ {
+  "sample": "D03_00286",
+  "nearest": "D03_01688",
+  "correlation": 0.9901807904243469
+ },
+ {
+  "sample": "D03_00233",
+  "nearest": "D03_02692",
+  "correlation": 0.990180253982544
+ },
+ {
+  "sample": "D03_00319",
+  "nearest": "D03_01696",
+  "correlation": 0.9901667237281799
+ },
+ {
+  "sample": "D03_00449",
+  "nearest": "D03_01330",
+  "correlation": 0.9900662899017334
+ },
+ {
+  "sample": "D03_00664",
+  "nearest": "D03_06351",
+  "correlation": 0.9900475144386292
+ },
+ {
+  "sample": "D03_00675",
+  "nearest": "D03_06112",
+  "correlation": 0.9899327754974365
+ },
+ {
+  "sample": "D03_00523",
+  "nearest": "D03_05674",
+  "correlation": 0.9897555112838745
+ },
+ {
+  "sample": "D03_00508",
+  "nearest": "D03_05836",
+  "correlation": 0.9897322058677673
+ },
+ {
+  "sample": "D03_00347",
+  "nearest": "D03_03594",
+  "correlation": 0.9897057414054871
+ },
+ {
+  "sample": "D03_00700",
+  "nearest": "D03_06500",
+  "correlation": 0.9896361827850342
+ },
+ {
+  "sample": "D03_00528",
+  "nearest": "D03_05407",
+  "correlation": 0.989632248878479
+ },
+ {
+  "sample": "D03_00581",
+  "nearest": "D03_06486",
+  "correlation": 0.9895931482315063
+ },
+ {
+  "sample": "D03_00084",
+  "nearest": "D03_03268",
+  "correlation": 0.9895344376564026
+ },
+ {
+  "sample": "D03_00611",
+  "nearest": "D03_04722",
+  "correlation": 0.9895160794258118
+ },
+ {
+  "sample": "D03_00584",
+  "nearest": "D03_07239",
+  "correlation": 0.9894372820854187
+ },
+ {
+  "sample": "D03_00572",
+  "nearest": "D03_06039",
+  "correlation": 0.9894111752510071
+ },
+ {
+  "sample": "D03_00650",
+  "nearest": "D03_04590",
+  "correlation": 0.9893906116485596
+ },
+ {
+  "sample": "D03_00230",
+  "nearest": "D03_01336",
+  "correlation": 0.9892998337745667
+ },
+ {
+  "sample": "D03_00016",
+  "nearest": "D03_01601",
+  "correlation": 0.9892717599868774
+ },
+ {
+  "sample": "D03_00274",
+  "nearest": "D03_02200",
+  "correlation": 0.9892582893371582
+ },
+ {
+  "sample": "D03_00077",
+  "nearest": "D03_02122",
+  "correlation": 0.9888768792152405
+ },
+ {
+  "sample": "D03_00707",
+  "nearest": "D03_05290",
+  "correlation": 0.988818883895874
+ },
+ {
+  "sample": "D03_00694",
+  "nearest": "D03_07039",
+  "correlation": 0.9887258410453796
+ },
+ {
+  "sample": "D03_00073",
+  "nearest": "D03_03601",
+  "correlation": 0.988720178604126
+ },
+ {
+  "sample": "D03_00459",
+  "nearest": "D03_05108",
+  "correlation": 0.98871910572052
+ },
+ {
+  "sample": "D03_00638",
+  "nearest": "D03_04581",
+  "correlation": 0.9887140989303589
+ },
+ {
+  "sample": "D03_00069",
+  "nearest": "D03_01944",
+  "correlation": 0.9885465502738953
+ },
+ {
+  "sample": "D03_00341",
+  "nearest": "D03_02653",
+  "correlation": 0.9884675741195679
+ },
+ {
+  "sample": "D03_00112",
+  "nearest": "D03_01655",
+  "correlation": 0.9884543418884277
+ },
+ {
+  "sample": "D03_00511",
+  "nearest": "D03_04497",
+  "correlation": 0.9883559346199036
+ },
+ {
+  "sample": "D03_00411",
+  "nearest": "D03_03617",
+  "correlation": 0.9883476495742798
+ },
+ {
+  "sample": "D03_00673",
+  "nearest": "D03_04790",
+  "correlation": 0.9882268905639648
+ },
+ {
+  "sample": "D03_00373",
+  "nearest": "D03_01278",
+  "correlation": 0.9881793856620789
+ },
+ {
+  "sample": "D03_00635",
+  "nearest": "D03_06595",
+  "correlation": 0.9880626201629639
+ },
+ {
+  "sample": "D03_00645",
+  "nearest": "D03_04834",
+  "correlation": 0.9880610704421997
+ },
+ {
+  "sample": "D03_00052",
+  "nearest": "D03_01839",
+  "correlation": 0.9880385398864746
+ },
+ {
+  "sample": "D03_00343",
+  "nearest": "D03_01671",
+  "correlation": 0.9879918098449707
+ },
+ {
+  "sample": "D03_00615",
+  "nearest": "D03_05079",
+  "correlation": 0.9879393577575684
+ },
+ {
+  "sample": "D03_00567",
+  "nearest": "D03_04878",
+  "correlation": 0.987903356552124
+ },
+ {
+  "sample": "D03_00594",
+  "nearest": "D03_05252",
+  "correlation": 0.9878796935081482
+ },
+ {
+  "sample": "D03_00212",
+  "nearest": "D03_04302",
+  "correlation": 0.987781822681427
+ },
+ {
+  "sample": "D03_00662",
+  "nearest": "D03_07058",
+  "correlation": 0.9877528548240662
+ },
+ {
+  "sample": "D03_00381",
+  "nearest": "D03_03939",
+  "correlation": 0.987644612789154
+ },
+ {
+  "sample": "D03_00453",
+  "nearest": "D03_06045",
+  "correlation": 0.987354576587677
+ },
+ {
+  "sample": "D03_00538",
+  "nearest": "D03_07029",
+  "correlation": 0.9870730638504028
+ },
+ {
+  "sample": "D03_00658",
+  "nearest": "D03_04490",
+  "correlation": 0.9869644641876221
+ },
+ {
+  "sample": "D03_00431",
+  "nearest": "D03_01330",
+  "correlation": 0.9866928458213806
+ },
+ {
+  "sample": "D03_00630",
+  "nearest": "D03_05078",
+  "correlation": 0.9866558909416199
+ },
+ {
+  "sample": "D03_00056",
+  "nearest": "D03_01734",
+  "correlation": 0.986577033996582
+ },
+ {
+  "sample": "D03_00495",
+  "nearest": "D03_04834",
+  "correlation": 0.9864940047264099
+ },
+ {
+  "sample": "D03_00426",
+  "nearest": "D03_02133",
+  "correlation": 0.9863994121551514
+ },
+ {
+  "sample": "D03_00498",
+  "nearest": "D03_05229",
+  "correlation": 0.9862646460533142
+ },
+ {
+  "sample": "D03_00406",
+  "nearest": "D03_01244",
+  "correlation": 0.9862181544303894
+ },
+ {
+  "sample": "D03_00257",
+  "nearest": "D03_01552",
+  "correlation": 0.9862067699432373
+ },
+ {
+  "sample": "D03_00340",
+  "nearest": "D03_03373",
+  "correlation": 0.986136794090271
+ },
+ {
+  "sample": "D03_00568",
+  "nearest": "D03_05404",
+  "correlation": 0.9861181974411011
+ },
+ {
+  "sample": "D03_00012",
+  "nearest": "D03_02761",
+  "correlation": 0.9860027432441711
+ },
+ {
+  "sample": "D03_00492",
+  "nearest": "D03_06774",
+  "correlation": 0.9859441518783569
+ },
+ {
+  "sample": "D03_00031",
+  "nearest": "D03_01952",
+  "correlation": 0.985943615436554
+ },
+ {
+  "sample": "D03_00293",
+  "nearest": "D03_00970",
+  "correlation": 0.9859001636505127
+ },
+ {
+  "sample": "D03_00656",
+  "nearest": "D03_07239",
+  "correlation": 0.9858960509300232
+ },
+ {
+  "sample": "D03_00560",
+  "nearest": "D03_04759",
+  "correlation": 0.9857573509216309
+ },
+ {
+  "sample": "D03_00526",
+  "nearest": "D03_04478",
+  "correlation": 0.9857220649719238
+ },
+ {
+  "sample": "D03_00592",
+  "nearest": "D03_05736",
+  "correlation": 0.9856203198432922
+ },
+ {
+  "sample": "D03_00173",
+  "nearest": "D03_01293",
+  "correlation": 0.9855108261108398
+ },
+ {
+  "sample": "D03_00209",
+  "nearest": "D03_01414",
+  "correlation": 0.9854852557182312
+ },
+ {
+  "sample": "D03_00608",
+  "nearest": "D03_05572",
+  "correlation": 0.9854690432548523
+ },
+ {
+  "sample": "D03_00105",
+  "nearest": "D03_02637",
+  "correlation": 0.9853978157043457
+ },
+ {
+  "sample": "D03_00321",
+  "nearest": "D03_03062",
+  "correlation": 0.9852584600448608
+ },
+ {
+  "sample": "D03_00496",
+  "nearest": "D03_06256",
+  "correlation": 0.9851232767105103
+ },
+ {
+  "sample": "D03_00585",
+  "nearest": "D03_05240",
+  "correlation": 0.9850761294364929
+ },
+ {
+  "sample": "D03_00533",
+  "nearest": "D03_05626",
+  "correlation": 0.985010027885437
+ },
+ {
+  "sample": "D03_00376",
+  "nearest": "D03_02858",
+  "correlation": 0.9849916696548462
+ },
+ {
+  "sample": "D03_00709",
+  "nearest": "D03_06556",
+  "correlation": 0.9849827289581299
+ },
+ {
+  "sample": "D03_00555",
+  "nearest": "D03_06298",
+  "correlation": 0.9848845601081848
+ },
+ {
+  "sample": "D03_00513",
+  "nearest": "D03_04968",
+  "correlation": 0.9848375916481018
+ },
+ {
+  "sample": "D03_00391",
+  "nearest": "D03_04399",
+  "correlation": 0.9848308563232422
+ },
+ {
+  "sample": "D03_00655",
+  "nearest": "D03_02103",
+  "correlation": 0.9847456812858582
+ },
+ {
+  "sample": "D03_00214",
+  "nearest": "D03_01601",
+  "correlation": 0.9846549034118652
+ },
+ {
+  "sample": "D03_00302",
+  "nearest": "D03_02923",
+  "correlation": 0.9845883250236511
+ },
+ {
+  "sample": "D03_00207",
+  "nearest": "D03_03875",
+  "correlation": 0.984575092792511
+ },
+ {
+  "sample": "D03_00025",
+  "nearest": "D03_02723",
+  "correlation": 0.9845091700553894
+ },
+ {
+  "sample": "D03_00196",
+  "nearest": "D03_00763",
+  "correlation": 0.9844968318939209
+ },
+ {
+  "sample": "D03_00365",
+  "nearest": "D03_01307",
+  "correlation": 0.9843555688858032
+ },
+ {
+  "sample": "D03_00197",
+  "nearest": "D03_01042",
+  "correlation": 0.9840636253356934
+ },
+ {
+  "sample": "D03_00451",
+  "nearest": "D03_01520",
+  "correlation": 0.9838900566101074
+ },
+ {
+  "sample": "D03_00043",
+  "nearest": "D03_02322",
+  "correlation": 0.9837982058525085
+ },
+ {
+  "sample": "D03_00687",
+  "nearest": "D03_05139",
+  "correlation": 0.9837793111801147
+ },
+ {
+  "sample": "D03_00018",
+  "nearest": "D03_01049",
+  "correlation": 0.983753502368927
+ },
+ {
+  "sample": "D03_00244",
+  "nearest": "D03_02850",
+  "correlation": 0.9837435483932495
+ },
+ {
+  "sample": "D03_00143",
+  "nearest": "D03_00778",
+  "correlation": 0.9837321043014526
+ },
+ {
+  "sample": "D03_00462",
+  "nearest": "D03_04736",
+  "correlation": 0.9836760759353638
+ },
+ {
+  "sample": "D03_00667",
+  "nearest": "D03_05600",
+  "correlation": 0.9836668968200684
+ },
+ {
+  "sample": "D03_00281",
+  "nearest": "D03_00778",
+  "correlation": 0.9834968447685242
+ },
+ {
+  "sample": "D03_00450",
+  "nearest": "D03_02107",
+  "correlation": 0.9833775758743286
+ },
+ {
+  "sample": "D03_00484",
+  "nearest": "D03_06699",
+  "correlation": 0.9832867980003357
+ },
+ {
+  "sample": "D03_00387",
+  "nearest": "D03_03569",
+  "correlation": 0.983244776725769
+ },
+ {
+  "sample": "D03_00277",
+  "nearest": "D03_01634",
+  "correlation": 0.9831315875053406
+ },
+ {
+  "sample": "D03_00546",
+  "nearest": "D03_05897",
+  "correlation": 0.9831194877624512
+ },
+ {
+  "sample": "D03_00316",
+  "nearest": "D03_03861",
+  "correlation": 0.9830818772315979
+ },
+ {
+  "sample": "D03_00501",
+  "nearest": "D03_06242",
+  "correlation": 0.9829158186912537
+ },
+ {
+  "sample": "D03_00556",
+  "nearest": "D03_04870",
+  "correlation": 0.9829114079475403
+ },
+ {
+  "sample": "D03_00083",
+  "nearest": "D03_02071",
+  "correlation": 0.9827176928520203
+ },
+ {
+  "sample": "D03_00160",
+  "nearest": "D03_02737",
+  "correlation": 0.9824442267417908
+ },
+ {
+  "sample": "D03_00383",
+  "nearest": "D03_03783",
+  "correlation": 0.9823977947235107
+ },
+ {
+  "sample": "D03_00519",
+  "nearest": "D03_05471",
+  "correlation": 0.9822440147399902
+ },
+ {
+  "sample": "D03_00607",
+  "nearest": "D03_04543",
+  "correlation": 0.9821168780326843
+ },
+ {
+  "sample": "D03_00194",
+  "nearest": "D03_03292",
+  "correlation": 0.9818274974822998
+ },
+ {
+  "sample": "D03_00264",
+  "nearest": "D03_03386",
+  "correlation": 0.981805682182312
+ },
+ {
+  "sample": "D03_00109",
+  "nearest": "D03_03981",
+  "correlation": 0.9816282391548157
+ },
+ {
+  "sample": "D03_00380",
+  "nearest": "D03_02845",
+  "correlation": 0.981545627117157
+ },
+ {
+  "sample": "D03_00295",
+  "nearest": "D03_04157",
+  "correlation": 0.9814100861549377
+ },
+ {
+  "sample": "D03_00593",
+  "nearest": "D03_05776",
+  "correlation": 0.981181800365448
+ },
+ {
+  "sample": "D03_00259",
+  "nearest": "D03_04443",
+  "correlation": 0.9808472990989685
+ },
+ {
+  "sample": "D03_00124",
+  "nearest": "D03_04047",
+  "correlation": 0.9807925224304199
+ },
+ {
+  "sample": "D03_00642",
+  "nearest": "D03_06834",
+  "correlation": 0.980705738067627
+ },
+ {
+  "sample": "D03_00033",
+  "nearest": "D03_02228",
+  "correlation": 0.9807021021842957
+ },
+ {
+  "sample": "D03_00241",
+  "nearest": "D03_01005",
+  "correlation": 0.9806216359138489
+ },
+ {
+  "sample": "D03_00111",
+  "nearest": "D03_02389",
+  "correlation": 0.9806030988693237
+ },
+ {
+  "sample": "D03_00175",
+  "nearest": "D03_03739",
+  "correlation": 0.9805296063423157
+ },
+ {
+  "sample": "D03_00126",
+  "nearest": "D03_03518",
+  "correlation": 0.9804667830467224
+ },
+ {
+  "sample": "D03_00445",
+  "nearest": "D03_02651",
+  "correlation": 0.9804131388664246
+ },
+ {
+  "sample": "D03_00524",
+  "nearest": "D03_04605",
+  "correlation": 0.9803720712661743
+ },
+ {
+  "sample": "D03_00165",
+  "nearest": "D03_01490",
+  "correlation": 0.9802284240722656
+ },
+ {
+  "sample": "D03_00596",
+  "nearest": "D03_06208",
+  "correlation": 0.9801543951034546
+ },
+ {
+  "sample": "D03_00595",
+  "nearest": "D03_06140",
+  "correlation": 0.9800786972045898
+ },
+ {
+  "sample": "D03_00089",
+  "nearest": "D03_03514",
+  "correlation": 0.9800639152526855
+ },
+ {
+  "sample": "D03_00629",
+  "nearest": "D03_06626",
+  "correlation": 0.9800500869750977
+ },
+ {
+  "sample": "D03_00702",
+  "nearest": "D03_07067",
+  "correlation": 0.9799215793609619
+ },
+ {
+  "sample": "D03_00672",
+  "nearest": "D03_06720",
+  "correlation": 0.9796329140663147
+ },
+ {
+  "sample": "D03_00367",
+  "nearest": "D03_01665",
+  "correlation": 0.9795466065406799
+ },
+ {
+  "sample": "D03_00494",
+  "nearest": "D03_04643",
+  "correlation": 0.9794877767562866
+ },
+ {
+  "sample": "D03_00586",
+  "nearest": "D03_05682",
+  "correlation": 0.9794744253158569
+ },
+ {
+  "sample": "D03_00669",
+  "nearest": "D03_06066",
+  "correlation": 0.979436993598938
+ },
+ {
+  "sample": "D03_00229",
+  "nearest": "D03_01443",
+  "correlation": 0.9794290661811829
+ },
+ {
+  "sample": "D03_00419",
+  "nearest": "D03_01125",
+  "correlation": 0.9794054627418518
+ },
+ {
+  "sample": "D03_00582",
+  "nearest": "D03_06995",
+  "correlation": 0.9786784648895264
+ },
+ {
+  "sample": "D03_00550",
+  "nearest": "D03_05912",
+  "correlation": 0.9786592721939087
+ },
+ {
+  "sample": "D03_00499",
+  "nearest": "D03_06896",
+  "correlation": 0.9785792827606201
+ },
+ {
+  "sample": "D03_00643",
+  "nearest": "D03_06247",
+  "correlation": 0.9785230159759521
+ },
+ {
+  "sample": "D03_00481",
+  "nearest": "D03_05109",
+  "correlation": 0.9783977270126343
+ },
+ {
+  "sample": "D03_00003",
+  "nearest": "D03_01554",
+  "correlation": 0.9783757328987122
+ },
+ {
+  "sample": "D03_00027",
+  "nearest": "D03_02209",
+  "correlation": 0.9783360362052917
+ },
+ {
+  "sample": "D03_00342",
+  "nearest": "D03_04347",
+  "correlation": 0.9780881404876709
+ },
+ {
+  "sample": "D03_00393",
+  "nearest": "D03_01948",
+  "correlation": 0.9779109358787537
+ },
+ {
+  "sample": "D03_00327",
+  "nearest": "D03_02229",
+  "correlation": 0.9778926968574524
+ },
+ {
+  "sample": "D03_00457",
+  "nearest": "D03_05639",
+  "correlation": 0.9778797030448914
+ },
+ {
+  "sample": "D03_00312",
+  "nearest": "D03_01952",
+  "correlation": 0.9777206182479858
+ },
+ {
+  "sample": "D03_00653",
+  "nearest": "D03_06280",
+  "correlation": 0.9775280356407166
+ },
+ {
+  "sample": "D03_00075",
+  "nearest": "D03_01893",
+  "correlation": 0.9774928689002991
+ },
+ {
+  "sample": "D03_00223",
+  "nearest": "D03_02780",
+  "correlation": 0.9774723052978516
+ },
+ {
+  "sample": "D03_00580",
+  "nearest": "D03_07003",
+  "correlation": 0.9774688482284546
+ },
+ {
+  "sample": "D03_00562",
+  "nearest": "D03_06203",
+  "correlation": 0.9773761630058289
+ },
+ {
+  "sample": "D03_00054",
+  "nearest": "D03_01379",
+  "correlation": 0.9773293733596802
+ },
+ {
+  "sample": "D03_00251",
+  "nearest": "D03_03571",
+  "correlation": 0.9771668910980225
+ },
+ {
+  "sample": "D03_00601",
+  "nearest": "D03_04484",
+  "correlation": 0.9771068096160889
+ },
+ {
+  "sample": "D03_00522",
+  "nearest": "D03_04553",
+  "correlation": 0.9769353270530701
+ },
+ {
+  "sample": "D03_00609",
+  "nearest": "D03_07233",
+  "correlation": 0.9768971800804138
+ },
+ {
+  "sample": "D03_00137",
+  "nearest": "D03_03164",
+  "correlation": 0.9766005873680115
+ },
+ {
+  "sample": "D03_00200",
+  "nearest": "D03_04182",
+  "correlation": 0.9764798283576965
+ },
+ {
+  "sample": "D03_00415",
+  "nearest": "D03_04205",
+  "correlation": 0.9764640927314758
+ },
+ {
+  "sample": "D03_00272",
+  "nearest": "D03_01054",
+  "correlation": 0.9764568209648132
+ },
+ {
+  "sample": "D03_00401",
+  "nearest": "D03_02361",
+  "correlation": 0.976446270942688
+ },
+ {
+  "sample": "D03_00502",
+  "nearest": "D03_07152",
+  "correlation": 0.9762622714042664
+ },
+ {
+  "sample": "D03_00030",
+  "nearest": "D03_03288",
+  "correlation": 0.9759747982025146
+ },
+ {
+  "sample": "D03_00711",
+  "nearest": "D03_04507",
+  "correlation": 0.9759480357170105
+ },
+ {
+  "sample": "D03_00569",
+  "nearest": "D03_06291",
+  "correlation": 0.9758465886116028
+ },
+ {
+  "sample": "D03_00461",
+  "nearest": "D03_04533",
+  "correlation": 0.9757112264633179
+ },
+ {
+  "sample": "D03_00187",
+  "nearest": "D03_02510",
+  "correlation": 0.9755253791809082
+ },
+ {
+  "sample": "D03_00098",
+  "nearest": "D03_01675",
+  "correlation": 0.9754343032836914
+ },
+ {
+  "sample": "D03_00147",
+  "nearest": "D03_03157",
+  "correlation": 0.9754055738449097
+ },
+ {
+  "sample": "D03_00439",
+  "nearest": "D03_00877",
+  "correlation": 0.9753943681716919
+ },
+ {
+  "sample": "D03_00374",
+  "nearest": "D03_03216",
+  "correlation": 0.975257158279419
+ },
+ {
+  "sample": "D03_00434",
+  "nearest": "D03_01296",
+  "correlation": 0.9751030206680298
+ },
+ {
+  "sample": "D03_00308",
+  "nearest": "D03_01390",
+  "correlation": 0.9749817848205566
+ },
+ {
+  "sample": "D03_00133",
+  "nearest": "D03_03540",
+  "correlation": 0.9749563932418823
+ },
+ {
+  "sample": "D03_00565",
+  "nearest": "D03_06960",
+  "correlation": 0.974605917930603
+ },
+ {
+  "sample": "D03_00296",
+  "nearest": "D03_01425",
+  "correlation": 0.9744899272918701
+ },
+ {
+  "sample": "D03_00044",
+  "nearest": "D03_03939",
+  "correlation": 0.9743342399597168
+ },
+ {
+  "sample": "D03_00479",
+  "nearest": "D03_05117",
+  "correlation": 0.9742403626441956
+ },
+ {
+  "sample": "D03_00539",
+  "nearest": "D03_05833",
+  "correlation": 0.9741730690002441
+ },
+ {
+  "sample": "D03_00324",
+  "nearest": "D03_04330",
+  "correlation": 0.9741559624671936
+ },
+ {
+  "sample": "D03_00174",
+  "nearest": "D03_01905",
+  "correlation": 0.9740084409713745
+ },
+ {
+  "sample": "D03_00663",
+  "nearest": "D03_05749",
+  "correlation": 0.9739662408828735
+ },
+ {
+  "sample": "D03_00682",
+  "nearest": "D03_05293",
+  "correlation": 0.9738816618919373
+ },
+ {
+  "sample": "D03_00035",
+  "nearest": "D03_00930",
+  "correlation": 0.973702609539032
+ },
+ {
+  "sample": "D03_00617",
+  "nearest": "D03_06933",
+  "correlation": 0.9736537337303162
+ },
+ {
+  "sample": "D03_00234",
+  "nearest": "D03_03661",
+  "correlation": 0.9736075401306152
+ },
+ {
+  "sample": "D03_00377",
+  "nearest": "D03_01034",
+  "correlation": 0.9732896685600281
+ },
+ {
+  "sample": "D03_00487",
+  "nearest": "D03_06425",
+  "correlation": 0.9731047749519348
+ },
+ {
+  "sample": "D03_00298",
+  "nearest": "D03_04162",
+  "correlation": 0.9730182886123657
+ },
+ {
+  "sample": "D03_00474",
+  "nearest": "D03_06449",
+  "correlation": 0.9730092883110046
+ },
+ {
+  "sample": "D03_00436",
+  "nearest": "D03_00963",
+  "correlation": 0.9727984070777893
+ },
+ {
+  "sample": "D03_00404",
+  "nearest": "D03_01589",
+  "correlation": 0.9726836085319519
+ },
+ {
+  "sample": "D03_00303",
+  "nearest": "D03_02008",
+  "correlation": 0.9726817607879639
+ },
+ {
+  "sample": "D03_00339",
+  "nearest": "D03_02391",
+  "correlation": 0.9724279642105103
+ },
+ {
+  "sample": "D03_00388",
+  "nearest": "D03_02458",
+  "correlation": 0.9722716808319092
+ },
+ {
+  "sample": "D03_00045",
+  "nearest": "D03_04139",
+  "correlation": 0.9720224142074585
+ },
+ {
+  "sample": "D03_00119",
+  "nearest": "D03_01275",
+  "correlation": 0.9716387987136841
+ },
+ {
+  "sample": "D03_00037",
+  "nearest": "D03_06938",
+  "correlation": 0.971379280090332
+ },
+ {
+  "sample": "D03_00310",
+  "nearest": "D03_05107",
+  "correlation": 0.9710139632225037
+ },
+ {
+  "sample": "D03_00172",
+  "nearest": "D03_04401",
+  "correlation": 0.9708654880523682
+ },
+ {
+  "sample": "D03_00545",
+  "nearest": "D03_05603",
+  "correlation": 0.9707894325256348
+ },
+ {
+  "sample": "D03_00289",
+  "nearest": "D03_01580",
+  "correlation": 0.9705530405044556
+ },
+ {
+  "sample": "D03_00307",
+  "nearest": "D03_02292",
+  "correlation": 0.970313549041748
+ },
+ {
+  "sample": "D03_00136",
+  "nearest": "D03_04182",
+  "correlation": 0.9702709317207336
+ },
+ {
+  "sample": "D03_00270",
+  "nearest": "D03_00809",
+  "correlation": 0.969758152961731
+ },
+ {
+  "sample": "D03_00547",
+  "nearest": "D03_05634",
+  "correlation": 0.9697103500366211
+ },
+ {
+  "sample": "D03_00420",
+  "nearest": "D03_00877",
+  "correlation": 0.9696246981620789
+ },
+ {
+  "sample": "D03_00589",
+  "nearest": "D03_07043",
+  "correlation": 0.9693005681037903
+ },
+ {
+  "sample": "D03_00267",
+  "nearest": "D03_03238",
+  "correlation": 0.9692813158035278
+ },
+ {
+  "sample": "D03_00604",
+  "nearest": "D03_06223",
+  "correlation": 0.9692487120628357
+ },
+ {
+  "sample": "D03_00248",
+  "nearest": "D03_02043",
+  "correlation": 0.9692336320877075
+ },
+ {
+  "sample": "D03_00405",
+  "nearest": "D03_02783",
+  "correlation": 0.969196081161499
+ },
+ {
+  "sample": "D03_00311",
+  "nearest": "D03_03750",
+  "correlation": 0.969063937664032
+ },
+ {
+  "sample": "D03_00548",
+  "nearest": "D03_06940",
+  "correlation": 0.9684484004974365
+ },
+ {
+  "sample": "D03_00447",
+  "nearest": "D03_04423",
+  "correlation": 0.9684387445449829
+ },
+ {
+  "sample": "D03_00206",
+  "nearest": "D03_06262",
+  "correlation": 0.9683564901351929
+ },
+ {
+  "sample": "D03_00155",
+  "nearest": "D03_01406",
+  "correlation": 0.9683554768562317
+ },
+ {
+  "sample": "D03_00096",
+  "nearest": "D03_04293",
+  "correlation": 0.967945396900177
+ },
+ {
+  "sample": "D03_00213",
+  "nearest": "D03_02337",
+  "correlation": 0.9678681492805481
+ },
+ {
+  "sample": "D03_00680",
+  "nearest": "D03_06176",
+  "correlation": 0.967857301235199
+ },
+ {
+  "sample": "D03_00184",
+  "nearest": "D03_04035",
+  "correlation": 0.9678261876106262
+ },
+ {
+  "sample": "D03_00022",
+  "nearest": "D03_00856",
+  "correlation": 0.9675476551055908
+ },
+ {
+  "sample": "D03_00369",
+  "nearest": "D03_03815",
+  "correlation": 0.967495322227478
+ },
+ {
+  "sample": "D03_00414",
+  "nearest": "D03_02326",
+  "correlation": 0.967354953289032
+ },
+ {
+  "sample": "D03_00188",
+  "nearest": "D03_01533",
+  "correlation": 0.9672045111656189
+ },
+ {
+  "sample": "D03_00154",
+  "nearest": "D03_04269",
+  "correlation": 0.96699059009552
+ },
+ {
+  "sample": "D03_00198",
+  "nearest": "D03_04448",
+  "correlation": 0.9667112231254578
+ },
+ {
+  "sample": "D03_00636",
+  "nearest": "D03_05619",
+  "correlation": 0.9667056202888489
+ },
+ {
+  "sample": "D03_00246",
+  "nearest": "D03_01424",
+  "correlation": 0.9664778709411621
+ },
+ {
+  "sample": "D03_00120",
+  "nearest": "D03_04165",
+  "correlation": 0.9664053320884705
+ },
+ {
+  "sample": "D03_00161",
+  "nearest": "D03_03180",
+  "correlation": 0.9662931561470032
+ },
+ {
+  "sample": "D03_00039",
+  "nearest": "D03_03076",
+  "correlation": 0.9662887454032898
+ },
+ {
+  "sample": "D03_00138",
+  "nearest": "D03_02662",
+  "correlation": 0.9662788510322571
+ },
+ {
+  "sample": "D03_00306",
+  "nearest": "D03_03634",
+  "correlation": 0.9662404656410217
+ },
+ {
+  "sample": "D03_00330",
+  "nearest": "D03_01609",
+  "correlation": 0.965800940990448
+ },
+ {
+  "sample": "D03_00322",
+  "nearest": "D03_02106",
+  "correlation": 0.9652748107910156
+ },
+ {
+  "sample": "D03_00379",
+  "nearest": "D03_01602",
+  "correlation": 0.9651855826377869
+ },
+ {
+  "sample": "D03_00619",
+  "nearest": "D03_05527",
+  "correlation": 0.9651697278022766
+ },
+ {
+  "sample": "D03_00332",
+  "nearest": "D03_03657",
+  "correlation": 0.9650657176971436
+ },
+ {
+  "sample": "D03_00408",
+  "nearest": "D03_03479",
+  "correlation": 0.9647442698478699
+ },
+ {
+  "sample": "D03_00254",
+  "nearest": "D03_01142",
+  "correlation": 0.9644916653633118
+ },
+ {
+  "sample": "D03_00020",
+  "nearest": "D03_02031",
+  "correlation": 0.964335024356842
+ },
+ {
+  "sample": "D03_00292",
+  "nearest": "D03_02694",
+  "correlation": 0.96427321434021
+ },
+ {
+  "sample": "D03_00428",
+  "nearest": "D03_04182",
+  "correlation": 0.9640686511993408
+ },
+ {
+  "sample": "D03_00509",
+  "nearest": "D03_07157",
+  "correlation": 0.9636456370353699
+ },
+ {
+  "sample": "D03_00132",
+  "nearest": "D03_02540",
+  "correlation": 0.9634048938751221
+ },
+ {
+  "sample": "D03_00265",
+  "nearest": "D03_01312",
+  "correlation": 0.9633477330207825
+ },
+ {
+  "sample": "D03_00221",
+  "nearest": "D03_04618",
+  "correlation": 0.963337242603302
+ },
+ {
+  "sample": "D03_00099",
+  "nearest": "D03_04211",
+  "correlation": 0.9632460474967957
+ },
+ {
+  "sample": "D03_00392",
+  "nearest": "D03_01142",
+  "correlation": 0.9631559252738953
+ },
+ {
+  "sample": "D03_00050",
+  "nearest": "D03_02841",
+  "correlation": 0.9630528092384338
+ },
+ {
+  "sample": "D03_00422",
+  "nearest": "D03_01650",
+  "correlation": 0.9628985524177551
+ },
+ {
+  "sample": "D03_00048",
+  "nearest": "D03_01496",
+  "correlation": 0.9628840088844299
+ },
+ {
+  "sample": "D03_00466",
+  "nearest": "D03_05024",
+  "correlation": 0.9628785848617554
+ },
+ {
+  "sample": "D03_00553",
+  "nearest": "D03_06454",
+  "correlation": 0.9623560309410095
+ },
+ {
+  "sample": "D03_00421",
+  "nearest": "D03_00974",
+  "correlation": 0.9620155692100525
+ },
+ {
+  "sample": "D03_00600",
+  "nearest": "D03_05481",
+  "correlation": 0.9619688987731934
+ },
+ {
+  "sample": "D03_00226",
+  "nearest": "D03_01479",
+  "correlation": 0.9617719650268555
+ },
+ {
+  "sample": "D03_00166",
+  "nearest": "D03_03879",
+  "correlation": 0.9617499113082886
+ },
+ {
+  "sample": "D03_00157",
+  "nearest": "D03_03971",
+  "correlation": 0.9615737199783325
+ },
+ {
+  "sample": "D03_00228",
+  "nearest": "D03_02139",
+  "correlation": 0.9612205624580383
+ },
+ {
+  "sample": "D03_00131",
+  "nearest": "D03_03698",
+  "correlation": 0.9612048864364624
+ },
+ {
+  "sample": "D03_00299",
+  "nearest": "D03_03965",
+  "correlation": 0.9608066082000732
+ },
+ {
+  "sample": "D03_00395",
+  "nearest": "D03_02648",
+  "correlation": 0.9604797959327698
+ },
+ {
+  "sample": "D03_00104",
+  "nearest": "D03_04471",
+  "correlation": 0.9602605700492859
+ },
+ {
+  "sample": "D03_00409",
+  "nearest": "D03_01201",
+  "correlation": 0.9602552652359009
+ },
+ {
+  "sample": "D03_00205",
+  "nearest": "D03_03702",
+  "correlation": 0.9602234363555908
+ },
+ {
+  "sample": "D03_00320",
+  "nearest": "D03_03098",
+  "correlation": 0.960216224193573
+ },
+ {
+  "sample": "D03_00180",
+  "nearest": "D03_03129",
+  "correlation": 0.9600203633308411
+ },
+ {
+  "sample": "D03_00386",
+  "nearest": "D03_02293",
+  "correlation": 0.9598883986473083
+ },
+ {
+  "sample": "D03_00366",
+  "nearest": "D03_02754",
+  "correlation": 0.9596986770629883
+ },
+ {
+  "sample": "D03_00192",
+  "nearest": "D03_03873",
+  "correlation": 0.9596697092056274
+ },
+ {
+  "sample": "D03_00009",
+  "nearest": "D03_01813",
+  "correlation": 0.9595978260040283
+ },
+ {
+  "sample": "D03_00094",
+  "nearest": "D03_02392",
+  "correlation": 0.9595428705215454
+ },
+ {
+  "sample": "D03_00400",
+  "nearest": "D03_03511",
+  "correlation": 0.9594382643699646
+ },
+ {
+  "sample": "D03_00146",
+  "nearest": "D03_01406",
+  "correlation": 0.9594366550445557
+ },
+ {
+  "sample": "D03_00224",
+  "nearest": "D03_03906",
+  "correlation": 0.9588351845741272
+ },
+ {
+  "sample": "D03_00396",
+  "nearest": "D03_03343",
+  "correlation": 0.9587921500205994
+ },
+ {
+  "sample": "D03_00118",
+  "nearest": "D03_01245",
+  "correlation": 0.9587368965148926
+ },
+ {
+  "sample": "D03_00399",
+  "nearest": "D03_01340",
+  "correlation": 0.958681046962738
+ },
+ {
+  "sample": "D03_00211",
+  "nearest": "D03_02010",
+  "correlation": 0.9585567712783813
+ },
+ {
+  "sample": "D03_00705",
+  "nearest": "D03_06663",
+  "correlation": 0.9585357904434204
+ },
+ {
+  "sample": "D03_00074",
+  "nearest": "D03_03987",
+  "correlation": 0.958381175994873
+ },
+ {
+  "sample": "D03_00351",
+  "nearest": "D03_02847",
+  "correlation": 0.9582890868186951
+ },
+ {
+  "sample": "D03_00250",
+  "nearest": "D03_01614",
+  "correlation": 0.9578707814216614
+ },
+ {
+  "sample": "D03_00072",
+  "nearest": "D03_02757",
+  "correlation": 0.9577382802963257
+ },
+ {
+  "sample": "D03_00345",
+  "nearest": "D03_00776",
+  "correlation": 0.9575710296630859
+ },
+ {
+  "sample": "D03_00167",
+  "nearest": "D03_02360",
+  "correlation": 0.9575690031051636
+ },
+ {
+  "sample": "D03_00271",
+  "nearest": "D03_02545",
+  "correlation": 0.9574843645095825
+ },
+ {
+  "sample": "D03_00348",
+  "nearest": "D03_03228",
+  "correlation": 0.9574745893478394
+ },
+ {
+  "sample": "D03_00042",
+  "nearest": "D03_02496",
+  "correlation": 0.9573999643325806
+ },
+ {
+  "sample": "D03_00287",
+  "nearest": "D03_03244",
+  "correlation": 0.9573356509208679
+ },
+ {
+  "sample": "D03_00057",
+  "nearest": "D03_02877",
+  "correlation": 0.9573047161102295
+ },
+ {
+  "sample": "D03_00574",
+  "nearest": "D03_05799",
+  "correlation": 0.9572308659553528
+ },
+ {
+  "sample": "D03_00314",
+  "nearest": "D03_02716",
+  "correlation": 0.9569687843322754
+ },
+ {
+  "sample": "D03_00338",
+  "nearest": "D03_02562",
+  "correlation": 0.9568163156509399
+ },
+ {
+  "sample": "D03_00256",
+  "nearest": "D03_02279",
+  "correlation": 0.9566580653190613
+ },
+ {
+  "sample": "D03_00100",
+  "nearest": "D03_02822",
+  "correlation": 0.9565914273262024
+ },
+ {
+  "sample": "D03_00356",
+  "nearest": "D03_03247",
+  "correlation": 0.9562430381774902
+ },
+ {
+  "sample": "D03_00070",
+  "nearest": "D03_02510",
+  "correlation": 0.9562115669250488
+ },
+ {
+  "sample": "D03_00370",
+  "nearest": "D03_01572",
+  "correlation": 0.9561347365379333
+ },
+ {
+  "sample": "D03_00202",
+  "nearest": "D03_04067",
+  "correlation": 0.9560915231704712
+ },
+ {
+  "sample": "D03_00398",
+  "nearest": "D03_03416",
+  "correlation": 0.9560583829879761
+ },
+ {
+  "sample": "D03_00337",
+  "nearest": "D03_03890",
+  "correlation": 0.9560399651527405
+ },
+ {
+  "sample": "D03_00092",
+  "nearest": "D03_01797",
+  "correlation": 0.9557827115058899
+ },
+ {
+  "sample": "D03_00004",
+  "nearest": "D03_01534",
+  "correlation": 0.9557400941848755
+ },
+ {
+  "sample": "D03_00517",
+  "nearest": "D03_05038",
+  "correlation": 0.9556281566619873
+ },
+ {
+  "sample": "D03_00273",
+  "nearest": "D03_00789",
+  "correlation": 0.9555282592773438
+ },
+ {
+  "sample": "D03_00139",
+  "nearest": "D03_04219",
+  "correlation": 0.95551997423172
+ },
+ {
+  "sample": "D03_00218",
+  "nearest": "D03_02051",
+  "correlation": 0.9554865956306458
+ },
+ {
+  "sample": "D03_00145",
+  "nearest": "D03_03818",
+  "correlation": 0.9553090333938599
+ },
+ {
+  "sample": "D03_00047",
+  "nearest": "D03_01965",
+  "correlation": 0.9552586078643799
+ },
+ {
+  "sample": "D03_00068",
+  "nearest": "D03_01887",
+  "correlation": 0.95525723695755
+ },
+ {
+  "sample": "D03_00279",
+  "nearest": "D03_02435",
+  "correlation": 0.9552412033081055
+ },
+ {
+  "sample": "D03_00103",
+  "nearest": "D03_00758",
+  "correlation": 0.9551089406013489
+ },
+ {
+  "sample": "D03_00087",
+  "nearest": "D03_04352",
+  "correlation": 0.95509272813797
+ },
+ {
+  "sample": "D03_00255",
+  "nearest": "D03_02018",
+  "correlation": 0.9545302391052246
+ },
+ {
+  "sample": "D03_00085",
+  "nearest": "D03_01341",
+  "correlation": 0.9544988870620728
+ },
+ {
+  "sample": "D03_00249",
+  "nearest": "D03_02595",
+  "correlation": 0.9543902277946472
+ },
+ {
+  "sample": "D03_00193",
+  "nearest": "D03_03586",
+  "correlation": 0.9543867111206055
+ },
+ {
+  "sample": "D03_00358",
+  "nearest": "D03_03884",
+  "correlation": 0.9542876482009888
+ },
+ {
+  "sample": "D03_00168",
+  "nearest": "D03_03915",
+  "correlation": 0.9540512561798096
+ },
+ {
+  "sample": "D03_00088",
+  "nearest": "D03_03159",
+  "correlation": 0.9534404277801514
+ },
+ {
+  "sample": "D03_00317",
+  "nearest": "D03_03991",
+  "correlation": 0.9532033205032349
+ },
+ {
+  "sample": "D03_00371",
+  "nearest": "D03_04292",
+  "correlation": 0.9531022906303406
+ },
+ {
+  "sample": "D03_00148",
+  "nearest": "D03_02180",
+  "correlation": 0.9530725479125977
+ },
+ {
+  "sample": "D03_00350",
+  "nearest": "D03_04372",
+  "correlation": 0.9530138373374939
+ },
+ {
+  "sample": "D03_00344",
+  "nearest": "D03_04437",
+  "correlation": 0.9527785778045654
+ },
+ {
+  "sample": "D03_00023",
+  "nearest": "D03_00766",
+  "correlation": 0.9525115489959717
+ },
+ {
+  "sample": "D03_00208",
+  "nearest": "D03_01373",
+  "correlation": 0.9524916410446167
+ },
+ {
+  "sample": "D03_00117",
+  "nearest": "D03_04374",
+  "correlation": 0.9523716568946838
+ },
+ {
+  "sample": "D03_00278",
+  "nearest": "D03_03794",
+  "correlation": 0.9523276090621948
+ },
+ {
+  "sample": "D03_00353",
+  "nearest": "D03_01226",
+  "correlation": 0.9521145224571228
+ },
+ {
+  "sample": "D03_00429",
+  "nearest": "D03_01330",
+  "correlation": 0.9521048665046692
+ },
+ {
+  "sample": "D03_00597",
+  "nearest": "D03_05824",
+  "correlation": 0.9520828127861023
+ },
+ {
+  "sample": "D03_00476",
+  "nearest": "D03_05285",
+  "correlation": 0.9520620703697205
+ },
+ {
+  "sample": "D03_00326",
+  "nearest": "D03_01373",
+  "correlation": 0.9519554972648621
+ },
+ {
+  "sample": "D03_00128",
+  "nearest": "D03_02350",
+  "correlation": 0.9519070982933044
+ },
+ {
+  "sample": "D03_00258",
+  "nearest": "D03_01923",
+  "correlation": 0.9518857002258301
+ },
+ {
+  "sample": "D03_00091",
+  "nearest": "D03_00727",
+  "correlation": 0.9516221284866333
+ },
+ {
+  "sample": "D03_00510",
+  "nearest": "D03_05971",
+  "correlation": 0.9512613415718079
+ },
+ {
+  "sample": "D03_00384",
+  "nearest": "D03_02428",
+  "correlation": 0.9511499404907227
+ },
+ {
+  "sample": "D03_00176",
+  "nearest": "D03_02354",
+  "correlation": 0.9510385394096375
+ },
+ {
+  "sample": "D03_00407",
+  "nearest": "D03_02426",
+  "correlation": 0.9507990479469299
+ },
+ {
+  "sample": "D03_00686",
+  "nearest": "D03_02651",
+  "correlation": 0.9506936073303223
+ },
+ {
+  "sample": "D03_00082",
+  "nearest": "D03_02957",
+  "correlation": 0.9504716396331787
+ },
+ {
+  "sample": "D03_00382",
+  "nearest": "D03_01527",
+  "correlation": 0.950413167476654
+ },
+ {
+  "sample": "D03_00011",
+  "nearest": "D03_01161",
+  "correlation": 0.9502637386322021
+ },
+ {
+  "sample": "D03_00010",
+  "nearest": "D03_03355",
+  "correlation": 0.9495581388473511
+ },
+ {
+  "sample": "D03_00410",
+  "nearest": "D03_01648",
+  "correlation": 0.9494585394859314
+ },
+ {
+  "sample": "D03_00080",
+  "nearest": "D03_07249",
+  "correlation": 0.9490035176277161
+ },
+ {
+  "sample": "D03_00518",
+  "nearest": "D03_05508",
+  "correlation": 0.9488540291786194
+ },
+ {
+  "sample": "D03_00106",
+  "nearest": "D03_04310",
+  "correlation": 0.9484685063362122
+ },
+ {
+  "sample": "D03_00162",
+  "nearest": "D03_01100",
+  "correlation": 0.9484353065490723
+ },
+ {
+  "sample": "D03_00349",
+  "nearest": "D03_00865",
+  "correlation": 0.9483750462532043
+ },
+ {
+  "sample": "D03_00066",
+  "nearest": "D03_02283",
+  "correlation": 0.9480484127998352
+ },
+ {
+  "sample": "D03_00102",
+  "nearest": "D03_02580",
+  "correlation": 0.9479023218154907
+ },
+ {
+  "sample": "D03_00285",
+  "nearest": "D03_01036",
+  "correlation": 0.9474266767501831
+ },
+ {
+  "sample": "D03_00115",
+  "nearest": "D03_03451",
+  "correlation": 0.9472696781158447
+ },
+ {
+  "sample": "D03_00141",
+  "nearest": "D03_01502",
+  "correlation": 0.9471303820610046
+ },
+ {
+  "sample": "D03_00122",
+  "nearest": "D03_06681",
+  "correlation": 0.9469245076179504
+ },
+ {
+  "sample": "D03_00245",
+  "nearest": "D03_03896",
+  "correlation": 0.9468008279800415
+ },
+ {
+  "sample": "D03_00394",
+  "nearest": "D03_01925",
+  "correlation": 0.9465002417564392
+ },
+ {
+  "sample": "D03_00413",
+  "nearest": "D03_00893",
+  "correlation": 0.9463601112365723
+ },
+ {
+  "sample": "D03_00261",
+  "nearest": "D03_02056",
+  "correlation": 0.9458671808242798
+ },
+ {
+  "sample": "D03_00389",
+  "nearest": "D03_00719",
+  "correlation": 0.9458358287811279
+ },
+ {
+  "sample": "D03_00061",
+  "nearest": "D03_02476",
+  "correlation": 0.9457655549049377
+ },
+ {
+  "sample": "D03_00260",
+  "nearest": "D03_05219",
+  "correlation": 0.9457212090492249
+ },
+ {
+  "sample": "D03_00059",
+  "nearest": "D03_01666",
+  "correlation": 0.945638120174408
+ },
+ {
+  "sample": "D03_00150",
+  "nearest": "D03_02817",
+  "correlation": 0.9451688528060913
+ },
+ {
+  "sample": "D03_00053",
+  "nearest": "D03_02823",
+  "correlation": 0.9450898170471191
+ },
+ {
+  "sample": "D03_00203",
+  "nearest": "D03_06065",
+  "correlation": 0.9450875520706177
+ },
+ {
+  "sample": "D03_00357",
+  "nearest": "D03_05565",
+  "correlation": 0.945047914981842
+ },
+ {
+  "sample": "D03_00222",
+  "nearest": "D03_03151",
+  "correlation": 0.944894015789032
+ },
+ {
+  "sample": "D03_00195",
+  "nearest": "D03_04385",
+  "correlation": 0.9446902275085449
+ },
+ {
+  "sample": "D03_00170",
+  "nearest": "D03_02076",
+  "correlation": 0.944547712802887
+ },
+ {
+  "sample": "D03_00360",
+  "nearest": "D03_04128",
+  "correlation": 0.9443260431289673
+ },
+ {
+  "sample": "D03_00071",
+  "nearest": "D03_01757",
+  "correlation": 0.9440845847129822
+ },
+ {
+  "sample": "D03_00220",
+  "nearest": "D03_00997",
+  "correlation": 0.9439104199409485
+ },
+ {
+  "sample": "D03_00013",
+  "nearest": "D03_01773",
+  "correlation": 0.9435797333717346
+ },
+ {
+  "sample": "D03_00235",
+  "nearest": "D03_04047",
+  "correlation": 0.9433485865592957
+ },
+ {
+  "sample": "D03_00390",
+  "nearest": "D03_03567",
+  "correlation": 0.9431822896003723
+ },
+ {
+  "sample": "D03_00291",
+  "nearest": "D03_00754",
+  "correlation": 0.943157970905304
+ },
+ {
+  "sample": "D03_00186",
+  "nearest": "D03_00930",
+  "correlation": 0.9430761337280273
+ },
+ {
+  "sample": "D03_00191",
+  "nearest": "D03_00760",
+  "correlation": 0.9430140852928162
+ },
+ {
+  "sample": "D03_00331",
+  "nearest": "D03_03361",
+  "correlation": 0.9425760507583618
+ },
+ {
+  "sample": "D03_00130",
+  "nearest": "D03_03106",
+  "correlation": 0.9423267841339111
+ },
+ {
+  "sample": "D03_00125",
+  "nearest": "D03_01980",
+  "correlation": 0.9421918988227844
+ },
+ {
+  "sample": "D03_00060",
+  "nearest": "D03_02062",
+  "correlation": 0.9421677589416504
+ },
+ {
+  "sample": "D03_00095",
+  "nearest": "D03_03024",
+  "correlation": 0.9421411156654358
+ },
+ {
+  "sample": "D03_00090",
+  "nearest": "D03_00926",
+  "correlation": 0.9418801665306091
+ },
+ {
+  "sample": "D03_00452",
+  "nearest": "D03_03680",
+  "correlation": 0.9414730072021484
+ },
+ {
+  "sample": "D03_00178",
+  "nearest": "D03_03732",
+  "correlation": 0.941035807132721
+ },
+ {
+  "sample": "D03_00489",
+  "nearest": "D03_00974",
+  "correlation": 0.9403427243232727
+ },
+ {
+  "sample": "D03_00046",
+  "nearest": "D03_04209",
+  "correlation": 0.9400963187217712
+ },
+ {
+  "sample": "D03_00216",
+  "nearest": "D03_03785",
+  "correlation": 0.9398297667503357
+ },
+ {
+  "sample": "D03_00079",
+  "nearest": "D03_03239",
+  "correlation": 0.9395352602005005
+ },
+ {
+  "sample": "D03_00318",
+  "nearest": "D03_03650",
+  "correlation": 0.9395051598548889
+ },
+ {
+  "sample": "D03_00015",
+  "nearest": "D03_03701",
+  "correlation": 0.9393556118011475
+ },
+ {
+  "sample": "D03_00113",
+  "nearest": "D03_00992",
+  "correlation": 0.9393181204795837
+ },
+ {
+  "sample": "D03_00269",
+  "nearest": "D03_02284",
+  "correlation": 0.9387817978858948
+ },
+ {
+  "sample": "D03_00440",
+  "nearest": "D03_00820",
+  "correlation": 0.9385015368461609
+ },
+ {
+  "sample": "D03_00144",
+  "nearest": "D03_01737",
+  "correlation": 0.9382665753364563
+ },
+ {
+  "sample": "D03_00418",
+  "nearest": "D03_02923",
+  "correlation": 0.9382341504096985
+ },
+ {
+  "sample": "D03_00121",
+  "nearest": "D03_02540",
+  "correlation": 0.9382242560386658
+ },
+ {
+  "sample": "D03_00334",
+  "nearest": "D03_02861",
+  "correlation": 0.9381945729255676
+ },
+ {
+  "sample": "D03_00397",
+  "nearest": "D03_03796",
+  "correlation": 0.9378611445426941
+ },
+ {
+  "sample": "D03_00028",
+  "nearest": "D03_01844",
+  "correlation": 0.9375618100166321
+ },
+ {
+  "sample": "D03_00058",
+  "nearest": "D03_01922",
+  "correlation": 0.9369263052940369
+ },
+ {
+  "sample": "D03_00238",
+  "nearest": "D03_01709",
+  "correlation": 0.9368791580200195
+ },
+ {
+  "sample": "D03_00219",
+  "nearest": "D03_03344",
+  "correlation": 0.93636155128479
+ },
+ {
+  "sample": "D03_00323",
+  "nearest": "D03_01862",
+  "correlation": 0.9362093210220337
+ },
+ {
+  "sample": "D03_00333",
+  "nearest": "D03_01445",
+  "correlation": 0.9360485076904297
+ },
+ {
+  "sample": "D03_00029",
+  "nearest": "D03_03688",
+  "correlation": 0.9358668327331543
+ },
+ {
+  "sample": "D03_00036",
+  "nearest": "D03_02124",
+  "correlation": 0.9357866048812866
+ },
+ {
+  "sample": "D03_00064",
+  "nearest": "D03_03720",
+  "correlation": 0.9353485107421875
+ },
+ {
+  "sample": "D03_00217",
+  "nearest": "D03_06764",
+  "correlation": 0.9353240728378296
+ },
+ {
+  "sample": "D03_00152",
+  "nearest": "D03_06640",
+  "correlation": 0.9345147609710693
+ },
+ {
+  "sample": "D03_00159",
+  "nearest": "D03_00926",
+  "correlation": 0.9344058632850647
+ },
+ {
+  "sample": "D03_00114",
+  "nearest": "D03_05301",
+  "correlation": 0.9343536496162415
+ },
+ {
+  "sample": "D03_00378",
+  "nearest": "D03_04018",
+  "correlation": 0.9335914254188538
+ },
+ {
+  "sample": "D03_00446",
+  "nearest": "D03_02719",
+  "correlation": 0.9335604906082153
+ },
+ {
+  "sample": "D03_00297",
+  "nearest": "D03_03590",
+  "correlation": 0.9333962202072144
+ },
+ {
+  "sample": "D03_00253",
+  "nearest": "D03_04329",
+  "correlation": 0.9330610036849976
+ },
+ {
+  "sample": "D03_00435",
+  "nearest": "D03_01691",
+  "correlation": 0.9330328106880188
+ },
+ {
+  "sample": "D03_00313",
+  "nearest": "D03_05515",
+  "correlation": 0.932870626449585
+ },
+ {
+  "sample": "D03_00301",
+  "nearest": "D03_01210",
+  "correlation": 0.932799756526947
+ },
+ {
+  "sample": "D03_00199",
+  "nearest": "D03_02042",
+  "correlation": 0.9327822327613831
+ },
+ {
+  "sample": "D03_00215",
+  "nearest": "D03_03392",
+  "correlation": 0.9316794276237488
+ },
+ {
+  "sample": "D03_00158",
+  "nearest": "D03_03712",
+  "correlation": 0.931568443775177
+ },
+ {
+  "sample": "D03_00305",
+  "nearest": "D03_04320",
+  "correlation": 0.9307621121406555
+ },
+ {
+  "sample": "D03_00361",
+  "nearest": "D03_01647",
+  "correlation": 0.9307081699371338
+ },
+ {
+  "sample": "D03_00063",
+  "nearest": "D03_03530",
+  "correlation": 0.9305375218391418
+ },
+ {
+  "sample": "D03_00282",
+  "nearest": "D03_03052",
+  "correlation": 0.9301924109458923
+ },
+ {
+  "sample": "D03_00242",
+  "nearest": "D03_05078",
+  "correlation": 0.9300497174263
+ },
+ {
+  "sample": "D03_00129",
+  "nearest": "D03_01912",
+  "correlation": 0.9298538565635681
+ },
+ {
+  "sample": "D03_00465",
+  "nearest": "D03_00963",
+  "correlation": 0.9295076131820679
+ },
+ {
+  "sample": "D03_00210",
+  "nearest": "D03_02710",
+  "correlation": 0.9287702441215515
+ },
+ {
+  "sample": "D03_00097",
+  "nearest": "D03_02210",
+  "correlation": 0.9287510514259338
+ },
+ {
+  "sample": "D03_00002",
+  "nearest": "D03_04380",
+  "correlation": 0.9285605549812317
+ },
+ {
+  "sample": "D03_00362",
+  "nearest": "D03_06714",
+  "correlation": 0.928458034992218
+ },
+ {
+  "sample": "D03_00336",
+  "nearest": "D03_02952",
+  "correlation": 0.9284409880638123
+ },
+ {
+  "sample": "D03_00134",
+  "nearest": "D03_06079",
+  "correlation": 0.9280247688293457
+ },
+ {
+  "sample": "D03_00001",
+  "nearest": "D03_02085",
+  "correlation": 0.92767333984375
+ },
+ {
+  "sample": "D03_00252",
+  "nearest": "D03_03942",
+  "correlation": 0.9276132583618164
+ },
+ {
+  "sample": "D03_00123",
+  "nearest": "D03_03217",
+  "correlation": 0.9272400736808777
+ },
+ {
+  "sample": "D03_00055",
+  "nearest": "D03_03906",
+  "correlation": 0.9272027611732483
+ },
+ {
+  "sample": "D03_00237",
+  "nearest": "D03_01144",
+  "correlation": 0.9265259504318237
+ },
+ {
+  "sample": "D03_00107",
+  "nearest": "D03_01478",
+  "correlation": 0.9262043237686157
+ },
+ {
+  "sample": "D03_00183",
+  "nearest": "D03_01534",
+  "correlation": 0.9257003664970398
+ },
+ {
+  "sample": "D03_00000",
+  "nearest": "D03_02532",
+  "correlation": 0.9254150390625
+ },
+ {
+  "sample": "D03_00086",
+  "nearest": "D03_02330",
+  "correlation": 0.9246458411216736
+ },
+ {
+  "sample": "D03_00140",
+  "nearest": "D03_04358",
+  "correlation": 0.9244039058685303
+ },
+ {
+  "sample": "D03_00309",
+  "nearest": "D03_00920",
+  "correlation": 0.9243382215499878
+ },
+ {
+  "sample": "D03_00590",
+  "nearest": "D03_05122",
+  "correlation": 0.9231753945350647
+ },
+ {
+  "sample": "D03_00478",
+  "nearest": "D03_04123",
+  "correlation": 0.9227463006973267
+ },
+ {
+  "sample": "D03_00177",
+  "nearest": "D03_01820",
+  "correlation": 0.921598494052887
+ },
+ {
+  "sample": "D03_00275",
+  "nearest": "D03_03512",
+  "correlation": 0.9215381741523743
+ },
+ {
+  "sample": "D03_00375",
+  "nearest": "D03_06966",
+  "correlation": 0.9214307069778442
+ },
+ {
+  "sample": "D03_00354",
+  "nearest": "D03_03981",
+  "correlation": 0.9212071299552917
+ },
+ {
+  "sample": "D03_00108",
+  "nearest": "D03_01965",
+  "correlation": 0.9211917519569397
+ },
+ {
+  "sample": "D03_00062",
+  "nearest": "D03_03800",
+  "correlation": 0.920682430267334
+ },
+ {
+  "sample": "D03_00024",
+  "nearest": "D03_02173",
+  "correlation": 0.9199931025505066
+ },
+ {
+  "sample": "D03_00294",
+  "nearest": "D03_00926",
+  "correlation": 0.9193119406700134
+ },
+ {
+  "sample": "D03_00403",
+  "nearest": "D03_02312",
+  "correlation": 0.9184702634811401
+ },
+ {
+  "sample": "D03_00412",
+  "nearest": "D03_01358",
+  "correlation": 0.9174396395683289
+ },
+ {
+  "sample": "D03_00232",
+  "nearest": "D03_01715",
+  "correlation": 0.9163239002227783
+ },
+ {
+  "sample": "D03_00243",
+  "nearest": "D03_03510",
+  "correlation": 0.915692150592804
+ },
+ {
+  "sample": "D03_00149",
+  "nearest": "D03_01937",
+  "correlation": 0.9148449897766113
+ },
+ {
+  "sample": "D03_00021",
+  "nearest": "D03_03241",
+  "correlation": 0.9147445559501648
+ },
+ {
+  "sample": "D03_00116",
+  "nearest": "D03_04376",
+  "correlation": 0.9141939878463745
+ },
+ {
+  "sample": "D03_00164",
+  "nearest": "D03_01265",
+  "correlation": 0.9127662181854248
+ },
+ {
+  "sample": "D03_00038",
+  "nearest": "D03_02599",
+  "correlation": 0.9125175476074219
+ },
+ {
+  "sample": "D03_00280",
+  "nearest": "D03_03322",
+  "correlation": 0.9123786091804504
+ },
+ {
+  "sample": "D03_00101",
+  "nearest": "D03_03352",
+  "correlation": 0.9115641117095947
+ },
+ {
+  "sample": "D03_00041",
+  "nearest": "D03_02355",
+  "correlation": 0.9111539721488953
+ },
+ {
+  "sample": "D03_00372",
+  "nearest": "D03_02355",
+  "correlation": 0.9108720421791077
+ },
+ {
+  "sample": "D03_00263",
+  "nearest": "D03_00906",
+  "correlation": 0.9104435443878174
+ },
+ {
+  "sample": "D03_00093",
+  "nearest": "D03_04040",
+  "correlation": 0.9103278517723083
+ },
+ {
+  "sample": "D03_00300",
+  "nearest": "D03_02663",
+  "correlation": 0.9099006056785583
+ },
+ {
+  "sample": "D03_00335",
+  "nearest": "D03_02057",
+  "correlation": 0.9097954630851746
+ },
+ {
+  "sample": "D03_00268",
+  "nearest": "D03_02468",
+  "correlation": 0.9085134267807007
+ },
+ {
+  "sample": "D03_00276",
+  "nearest": "D03_02634",
+  "correlation": 0.9075950384140015
+ },
+ {
+  "sample": "D03_00151",
+  "nearest": "D03_00994",
+  "correlation": 0.9060960412025452
+ },
+ {
+  "sample": "D03_00288",
+  "nearest": "D03_03803",
+  "correlation": 0.902081310749054
+ },
+ {
+  "sample": "D03_00017",
+  "nearest": "D03_04041",
+  "correlation": 0.8985716104507446
+ },
+ {
+  "sample": "D03_00067",
+  "nearest": "D03_04083",
+  "correlation": 0.8968276381492615
+ },
+ {
+  "sample": "D03_00430",
+  "nearest": "D03_03391",
+  "correlation": 0.8966521620750427
+ },
+ {
+  "sample": "D03_00231",
+  "nearest": "D03_01265",
+  "correlation": 0.8960995078086853
+ },
+ {
+  "sample": "D03_00078",
+  "nearest": "D03_00899",
+  "correlation": 0.8937878012657166
+ },
+ {
+  "sample": "D03_00368",
+  "nearest": "D03_07114",
+  "correlation": 0.8936462998390198
+ },
+ {
+  "sample": "D03_00417",
+  "nearest": "D03_06221",
+  "correlation": 0.8901866674423218
+ },
+ {
+  "sample": "D03_00190",
+  "nearest": "D03_01447",
+  "correlation": 0.8884112238883972
+ },
+ {
+  "sample": "D03_00182",
+  "nearest": "D03_04096",
+  "correlation": 0.8793209791183472
+ },
+ {
+  "sample": "D03_00051",
+  "nearest": "D03_03205",
+  "correlation": 0.878757119178772
+ },
+ {
+  "sample": "D03_00442",
+  "nearest": "D03_06656",
+  "correlation": 0.8784242272377014
+ },
+ {
+  "sample": "D03_00425",
+  "nearest": "D03_03047",
+  "correlation": 0.8718194961547852
+ },
+ {
+  "sample": "D03_00424",
+  "nearest": "D03_05213",
+  "correlation": 0.8712164759635925
+ },
+ {
+  "sample": "D03_00448",
+  "nearest": "D03_05663",
+  "correlation": 0.8703212738037109
+ },
+ {
+  "sample": "D03_00437",
+  "nearest": "D03_01681",
+  "correlation": 0.8688121438026428
+ },
+ {
+  "sample": "D03_00185",
+  "nearest": "D03_01509",
+  "correlation": 0.8547516465187073
+ },
+ {
+  "sample": "D03_00443",
+  "nearest": "D03_01551",
+  "correlation": 0.8440985083580017
+ }
+]
