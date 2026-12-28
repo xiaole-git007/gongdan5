@@ -330,7 +330,17 @@ $("exit").onclick = async () => {
   await api("logout", {});
   location.reload();
 };
-function start() {
+async function start() {
+  const me = await api("me");
+  const role = {demo:"教学演示", inspector:"质检员", reviewer:"审核员", admin:"管理员"}[me.role];
+  document.body.dataset.role = me.role;
+  $("who").hidden = false;
+  $("who").textContent = role;
+  $("who").disabled = me.role !== "admin";
+  if (me.role === "admin") $("who").onclick = async () => {
+    const s = await api("admin/summary");
+    alert("产品 " + s.products + " 件　检测 " + s.tasks + " 次　质检复核 " + s.reviews + " 次");
+  };
   document.querySelector("header").hidden = false;
   document.querySelector("main").hidden = false;
   catalog().catch(warn);
@@ -356,6 +366,8 @@ window.addEventListener("DOMContentLoaded", async () => {
     return;
   }
   $("secret").hidden = m.local;
+  $("auth").elements.account.disabled = false;
+  for (const opt of $("auth").elements.account.options) opt.hidden = m.local && opt.value !== "inspector";
   $("tip").textContent = m.local
     ? "本机演示账号，仅限回环地址。"
     : "请使用内网质检账号登录。";

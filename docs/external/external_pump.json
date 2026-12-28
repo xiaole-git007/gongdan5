@@ -1,0 +1,96 @@
+{
+  "utc": "2026-12-28T02:37:05.764422+00:00",
+  "version": "audio_v3.1 · ONNX",
+  "archives": {
+    "dev_data_pump.zip": {
+      "sha256": "2f542dbd32e4ee046a73255e7783c40c7cdf6dc7db0af39505db0c1543367177",
+      "counts": {
+        "source_NG": 300,
+        "source_OK": 300,
+        "target_NG": 300,
+        "target_OK": 300,
+        "train": 3009
+      }
+    },
+    "eval_data_pump_train.zip": {
+      "sha256": "b9ed7ad02f84d736caf400d213728de84d00f2f64c19489f17052d9c42598663",
+      "counts": {
+        "train": 3009
+      }
+    }
+  },
+  "review_test": 1200,
+  "review_train_spotchecks": 4,
+  "unique_train": 6018,
+  "overlap": 0,
+  "evaluation_only": true,
+  "sha256_csv": "9583db7a8c8967d63f828b19b6a35c12f9033edbec4036c39286a35fbfcb3eda",
+  "results": {
+    "all": {
+      "uncorrected": {
+        "n": 1200,
+        "TP": 584,
+        "TN": 21,
+        "FP": 579,
+        "FN": 16,
+        "recall": 0.9733333333333334,
+        "F1": 0.6625070901871809,
+        "AUROC": 0.47686388888888886
+      },
+      "score": {
+        "n": 1200,
+        "TP": 584,
+        "TN": 21,
+        "FP": 579,
+        "FN": 16,
+        "recall": 0.9733333333333334,
+        "F1": 0.6625070901871809,
+        "AUROC": 0.47723333333333334
+      }
+    },
+    "source": {
+      "uncorrected": {
+        "n": 600,
+        "TP": 290,
+        "TN": 10,
+        "FP": 290,
+        "FN": 10,
+        "recall": 0.9666666666666667,
+        "F1": 0.6590909090909091,
+        "AUROC": 0.4633555555555556
+      },
+      "score": {
+        "n": 600,
+        "TP": 290,
+        "TN": 10,
+        "FP": 290,
+        "FN": 10,
+        "recall": 0.9666666666666667,
+        "F1": 0.6590909090909091,
+        "AUROC": 0.4639111111111111
+      }
+    },
+    "target": {
+      "uncorrected": {
+        "n": 600,
+        "TP": 294,
+        "TN": 11,
+        "FP": 289,
+        "FN": 6,
+        "recall": 0.98,
+        "F1": 0.665911664779162,
+        "AUROC": 0.4881666666666667
+      },
+      "score": {
+        "n": 600,
+        "TP": 294,
+        "TN": 11,
+        "FP": 289,
+        "FN": 6,
+        "recall": 0.98,
+        "F1": 0.665911664779162,
+        "AUROC": 0.48839444444444446
+      }
+    }
+  }
+}

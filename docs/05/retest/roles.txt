@@ -1,0 +1,6 @@
+PASS permission and login
+PASS product, duplicate, image and audio validation
+PASS DEP-08 audio-service 调用失败 · 服务不可用 · ConnectError
+PASS DEP-03..06 retry IQ-95A2AF8BEB0A41 5 83.67724609375 轮廓不规则
+PASS revision conflict, report and review
+PASS administrator / inspector / reviewer {'roles': ['admin', 'inspector', 'reviewer'], 'products': 1, 'tasks': 1, 'reviews': 1}

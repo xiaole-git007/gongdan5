@@ -1,0 +1,37 @@
+{
+  "compose": "本地 YAML 结构与挂载核对，未执行 docker compose up",
+  "services": [
+    "agent",
+    "audio",
+    "backend",
+    "frontend",
+    "fusion",
+    "grafana",
+    "minio",
+    "ollama",
+    "postgres",
+    "prometheus",
+    "qdrant",
+    "redis",
+    "visual"
+  ],
+  "externally_bound": [
+    "frontend",
+    "grafana"
+  ],
+  "verified_files": {
+    "models/cast.npz": "b6c61f41b8a6f25dfce7fd2c821087edd56e273d120cd05b181d7296806d9431",
+    "models/d05.sha256": "0edea28a8f1124544f4e32bdc8ea3745b417968ea0a8df4c4fb9d1900e4ac36a",
+    "models/fusion.json": "5f7ca365ac387846c1d73e46d1cb50d9e83a93ca7b8bf41c06eb222616b9f220",
+    "models/pcb_strict.pt": "9a44aaabfcf76b308f0ff39cf1e922df3eb0676dd811584031bef92c574cb503",
+    "models/public_camera.json": "41532e878887c38b8383a87a524d11c0b7ce237f61a53a5b0f55c2a2ffb59d55",
+    "models/pump.onnx": "20dcdc12d2ab89fe87a82ea33abf6c3dbe92803371748aa78037113d0bdb8a4a",
+    "models/records.json": "5f5050637d8504e38b2dcf39557a29cd21c388346b5161c1d3478cf662634900",
+    "models/resnet50-11ad3fa6.pth": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+    "models/threshold.json": "f0d548ed84351de4240a78451210f1b7a8e1be4e23305bd73a43e433bcfa2d65",
+    "models/vectors.npy": "893dd4a50c5a0522b0f1bc3b6a4ab6f9b51f65ab4cfaddeeb81ac02953a1255d",
+    "models/audio_v31.json": "1ec24da7fd0139faafee17cfe766543b3b9a791c98bad851da0948639bd548aa",
+    "models/d05_training.sha256": "d5a7ac43aac3091d3e681832e17fa215eec322febf956844bde65dd1991fbaa7"
+  },
+  "container_acceptance": false
+}

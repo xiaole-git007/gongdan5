@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")"
-test -f .env || { umask 077; sed '/PASSWORD=/d' .env.example > .env; for k in QC DB GRAFANA STORE; do echo "${k}_PASSWORD=$(openssl rand -hex 18)" >> .env; done; }
+test -f .env || { umask 077; sed '/PASSWORD=/d' .env.example > .env; for k in QC REVIEWER ADMIN DB GRAFANA STORE; do echo "${k}_PASSWORD=$(openssl rand -hex 18)" >> .env; done; }
 docker compose config -q
 nvidia-smi
 (cd .. && sha256sum -c models/SHA256SUMS)

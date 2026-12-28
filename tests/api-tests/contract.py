@@ -9,6 +9,9 @@ sys.path.insert(0, str(root))
 for key in ["DATABASE_URL", "MINIO", "REDIS"]:
     os.environ.pop(key, None)
 os.environ["QC_PASSWORD"] = "isolated-test"
+os.environ["REVIEWER_PASSWORD"] = "isolated-review"
+os.environ["ADMIN_PASSWORD"] = "isolated-admin"
+os.environ.pop("HTTPS", None)
 
 
 def wait(c, path):
@@ -82,10 +85,22 @@ with tempfile.TemporaryDirectory() as tmp:
             row["agent"]["observation"],
         )
         review = dict(revision=0, reviewer="TEST", opinion="临时库测试", action="复测")
+        assert c.get("/api/me").json()["can_review"] is False
+        assert c.post(path + "/review", json=review).status_code == 403
+        assert c.get("/api/admin/summary").status_code == 403
+        assert c.post("/api/logout").is_success
+        assert c.post("/api/login", data=dict(account="reviewer", secret="isolated-review")).is_success
+        assert c.get("/api/me").json()["can_submit"] is False
+        assert c.post("/api/products", json=prod).status_code == 403
+        assert c.get("/api/admin/summary").status_code == 403
         assert c.post(path + "/review", json=review).is_success
         assert c.post(path + "/review", json=review).status_code == 409
         assert "临时库测试" in c.get(path + "/files/report").text
         print("PASS revision conflict, report and review")
         assert c.post("/api/logout").is_success and c.get(path).status_code == 401
+        assert c.post("/api/login", data=dict(account="admin", secret="isolated-admin")).is_success
+        audit = c.get("/api/admin/summary").json()
+        assert audit["roles"] == ["admin", "inspector", "reviewer"] and audit["reviews"] == 1
+        print("PASS administrator / inspector / reviewer", audit)
         engine.dispose()
     os.chdir(root)

@@ -1,0 +1,70 @@
+WARNING:root:QC05 api /api/*  401 未登录或会话过期
+TC05-001 PASS | 监控鉴权、首页可访问，六项就绪
+TC05-002 PASS | IQ-7EE30EC8764746 POST /api/tasks 返回 202，53.68 ms，完成归档
+TC05-003 PASS | 四阶段输出、版本及耗时齐全。BC-005 新分 0.425210，保留复核
+WARNING:root:QC05 health audio-service  503 健康检查失败 · ConnectError
+WARNING:root:QC05 model audio-service IQ-BBD208776FA84B 503 服务不可用 · ConnectError
+Traceback (most recent call last):
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_backends\sync.py", line 215, in connect_tcp
+    sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
+  File "D:\jieshiqi\envs\yolo\lib\contextlib.py", line 137, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\OpenAlGPT\工单合集\工单05-运行监控、Badcase分析与模型优化\industrial-quality-inspection\backend\pipeline.py", line 89, in call
+    res = client.post(urls[role] + "/infer", json=payload, timeout=185)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "D:\jieshiqi\envs\yolo\lib\contextlib.py", line 137, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "D:\jieshiqi\envs\yolo\lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\OpenAlGPT\工单合集\工单05-运行监控、Badcase分析与模型优化\industrial-quality-inspection\backend\pipeline.py", line 164, in process
+    audio = a.result()
+  File "D:\jieshiqi\envs\yolo\lib\concurrent\futures\_base.py", line 446, in result
+    return self.__get_result()
+  File "D:\jieshiqi\envs\yolo\lib\concurrent\futures\_base.py", line 391, in __get_result
+    raise self._exception
+  File "D:\jieshiqi\envs\yolo\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "D:\OpenAlGPT\工单合集\工单05-运行监控、Badcase分析与模型优化\industrial-quality-inspection\backend\pipeline.py", line 114, in call
+    raise RuntimeError(role + " 调用失败 · " + error) from ex
+RuntimeError: audio-service 调用失败 · 服务不可用 · ConnectError
+WARNING:root:QC05 model audio-service SIM-TIMEOUT 504 模型推理超时 · ReadTimeout
+TC05-004 PASS | IQ-BBD208776FA84B 停止独立音频副本，记录 503 并原单重试成功。模拟超时另记 504

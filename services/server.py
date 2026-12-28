@@ -5,6 +5,13 @@ from fastapi.responses import PlainTextResponse
 role = os.environ["ROLE"]
 app = FastAPI(title=role)
 impl = runpy.run_path("services/" + role + "/main.py")
+if role == "audio-service":
+    # Ingestion-only: keep the frozen D04 scorer and the test-only index unchanged.
+    from pathlib import Path
+    extra = set(Path("models/d05_training.sha256").read_text("ascii").splitlines())
+    if len(extra) != 6018 or extra.intersection(impl["domains"]):
+        raise RuntimeError("D05 数据指纹版本不匹配")
+    impl["domains"].update(extra)
 lock = threading.Lock()
 calls = errors = seconds = 0
 

@@ -45,7 +45,7 @@ def outage_test(urls):
                     data = http.get(temp + "/health").raise_for_status().json()
                     assert data["ready"] and data["pid"] == child.pid
                     break
-                except httpx.ConnectError:
+                except (httpx.ConnectError, httpx.TimeoutException):
                     time.sleep(.2)
             else:
                 raise TimeoutError("音频副本未就绪")

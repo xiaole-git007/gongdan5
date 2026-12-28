@@ -1,0 +1,50 @@
+{
+  "services": [
+    {
+      "ready": true,
+      "device": "静态资源",
+      "service": "frontend"
+    },
+    {
+      "ready": true,
+      "device": "FastAPI",
+      "service": "backend"
+    },
+    {
+      "service": "visual-service",
+      "edition": "QC05",
+      "pid": 41040,
+      "device": "cuda",
+      "ready": true
+    },
+    {
+      "service": "audio-service",
+      "edition": "QC05",
+      "pid": 23112,
+      "device": "cpu",
+      "ready": true
+    },
+    {
+      "service": "fusion-service",
+      "edition": "QC05",
+      "pid": 45136,
+      "device": "cpu",
+      "ready": true
+    },
+    {
+      "service": "diagnosis-agent",
+      "edition": "QC05",
+      "pid": 42672,
+      "device": "cpu",
+      "ready": true
+    }
+  ],
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "used": 7611,
+    "total": 8188,
+    "util": 92
+  },
+  "storage": "SQLite / 本地文件",
+  "mode": "本机验证"
+}

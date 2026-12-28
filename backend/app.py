@@ -16,6 +16,17 @@ app = FastAPI(title="工单05 · 工业产品智能质检")
 password = os.getenv("QC_PASSWORD")
 if os.getenv("DATABASE_URL") and not password:
     raise SystemExit("请设置 QC_PASSWORD")
+accounts = {"inspector": password or ""}
+if password:
+    for role in ("admin", "reviewer"):
+        value = os.getenv(role.upper() + "_PASSWORD")
+        if value:
+            accounts[role] = value
+    if len(set(accounts.values())) != len(accounts):
+        raise SystemExit("请为每个角色分别配置口令")
+    if os.getenv("DATABASE_URL") and len(accounts) != 3:
+        raise SystemExit("内网模式需同时配置三类账号")
+
 for row in query("select id from tasks where state not in ('已完成','失败')"):
     workers.submit(process, row["id"])
 
@@ -29,6 +40,10 @@ async def auth(req: Request, next_call):
         req.state.account = user(req.cookies.get("qc05", ""))
         if not req.state.account:
             return JSONResponse({"detail": "请登录"}, 401)
+        if password and req.method == "POST" and req.url.path != "/api/logout":
+            expected = "reviewer" if req.url.path.rstrip("/").endswith("/review") else "inspector"
+            if req.state.account not in (expected, "admin"):
+                return JSONResponse({"detail": "当前角色没有此操作权限"}, 403)
     r = await next_call(req)
     if req.url.path.startswith("/api/"):
         r.headers["cache-control"] = "no-store"
@@ -58,8 +73,8 @@ def mode(req: Request):
 
 @app.post("/api/login")
 def login(response: Response, account: str = Form(...), secret: str = Form("")):
-    if account != "inspector" or not hmac.compare_digest(
-        secret.encode(), (password or "").encode()
+    if account not in accounts or not hmac.compare_digest(
+        secret.encode(), accounts[account].encode()
     ):
         raise HTTPException(401, "账户或口令错误")
     response.set_cookie(
@@ -71,6 +86,22 @@ def login(response: Response, account: str = Form(...), secret: str = Form("")):
         secure=os.getenv("HTTPS") == "1",
     )
     return dict(account=account)
+
+
+@app.get("/api/me")
+def me(req: Request):
+    a = req.state.account
+    return dict(account=a, role=a if password else "demo", can_review=not password or a in ("reviewer", "admin"),
+                can_submit=a in ("inspector", "admin"))
+
+
+@app.get("/api/admin/summary")
+def admin_summary(req: Request):
+    if req.state.account != "admin":
+        raise HTTPException(403, "仅管理员可查看")
+    return dict(roles=sorted(accounts), products=one("select count(*) n from products")["n"],
+                tasks=one("select count(*) n from tasks")["n"],
+                reviews=one("select count(*) n from reviews")["n"])
 
 
 @app.post("/api/logout")

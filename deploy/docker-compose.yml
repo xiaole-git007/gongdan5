@@ -35,6 +35,8 @@ services:
       MINIO_ROOT_PASSWORD: ${STORE_PASSWORD:?missing}
       REDIS: redis://redis:6379/0
       QC_PASSWORD: ${QC_PASSWORD:?missing}
+      REVIEWER_PASSWORD: ${REVIEWER_PASSWORD:?missing}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?missing}
       HTTPS: ${HTTPS:-0}
       FRONTEND_URL: http://frontend/
       VISUAL_URL: http://visual:8000

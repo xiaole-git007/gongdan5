@@ -27,7 +27,7 @@
       <button data-screen="desk">检测工作台</button>
       <button data-screen="products">产品档案</button>
     </nav>
-    <span id="live">正在连接</span><button id="exit">退出</button>
+    <span id="live">正在连接</span><button type="button" id="who" hidden></button><button id="exit">退出</button>
   </header>
   <main hidden>
     <section id="desk" hidden>
@@ -145,11 +145,7 @@
       <small class="overline">工业质检　 /　 工单 05</small>
       <h2>质检迭代工作台</h2>
       <label
-        >账号<input
-          name="account"
-          autocomplete="username"
-          value="inspector"
-          required /></label
+        >账号<select name="account" required><option value="inspector">质检员 · inspector</option><option value="reviewer">审核员 · reviewer</option><option value="admin">管理员 · admin</option></select></label
       ><label id="secret"
         >口令<input
           type="password"
