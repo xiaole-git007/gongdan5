@@ -138,20 +138,20 @@ function job(code) {
   if (code) $("choice").value = code;
   $("job").showModal();
 }
-all(".new").forEach((b) => (b.onclick = () => job()));
+all(".new, #monitorNew").forEach((b) => (b.onclick = () => job()));
 async function catalog() {
   products = await api("products");
   $("catalog").innerHTML =
     products
       .map(
         (p) =>
-          `<div class="card"><small>${esc(p.code)}</small><h2>${esc(p.name)}</h2><p>${esc(p.batch)} · ${p.kind === "cast" ? "铸件" : "PCB"}</p><button class="soft" data-code="${p.code}">新建检测 →</button></div>`,
+          `<div class="card"><small>${esc(p.code)}</small><h2>${esc(p.name)}</h2><p>${esc(p.batch)} · ${p.kind === "cast" ? "铸件" : "PCB"}</p><button class="soft" data-code="${esc(p.code)}">新建检测 →</button></div>`,
       )
       .join("") || "请先建立产品档案";
   $("choice").innerHTML = products
     .map(
       (p) =>
-        `<option value="${p.code}">${esc(p.name)} · ${esc(p.batch)} · ${p.code}</option>`,
+        `<option value="${esc(p.code)}">${esc(p.name)} · ${esc(p.batch)} · ${esc(p.code)}</option>`,
     )
     .join("");
   all("[data-code]").forEach((b) => (b.onclick = () => job(b.dataset.code)));
@@ -212,7 +212,7 @@ function list() {
     shown
       .map(
         (t) =>
-          `<button data-id="${t.id}" class="item ${active === t.id ? "picked" : ""}"><div class="row"><b>${esc(t.name)}</b>${tag(t.state === "已完成" ? t.level : t.state)}</div><small>${t.id}</small><small>${when(t.created).slice(5)} · ${t.revisions ? "已回填" : t.state === "已完成" ? "待复核" : t.state}</small></button>`,
+          `<button data-id="${esc(t.id)}" class="item ${active === t.id ? "picked" : ""}"><div class="row"><b>${esc(t.name)}</b>${tag(t.state === "已完成" ? t.level : t.state)}</div><small>${esc(t.id)}</small><small>${when(t.created).slice(5)} · ${t.revisions ? "已回填" : t.state === "已完成" ? "待复核" : t.state}</small></button>`,
       )
       .join("") || "<p>暂无匹配任务</p>";
   const bench = Array.from($("queue").children).filter(
@@ -253,6 +253,10 @@ async function load(uid) {
     $("detail").innerHTML = '<div class="card">请先建档并新建检测任务。</div>';
     return;
   }
+  if (active !== current?.id) {
+    $("rail").replaceChildren();
+    $("detail").innerHTML = '<div class="card empty">正在读取检测任务…</div>';
+  }
   let t = await api("tasks/" + encodeURIComponent(active));
   if (id !== request) return;
   current = t;
@@ -264,13 +268,14 @@ async function load(uid) {
     base = "/api/tasks/" + encodeURIComponent(t.id) + "/files/",
     ok = t.state === "已完成";
   $("detail").innerHTML =
-    `<div class="card hero"><div class="row"><h2>${esc(t.name)}　${tag(f?.status || t.state)}</h2>${ok ? '<a href="' + base + 'report">下载报告 ↓</a>' : ""}</div><p>${t.id}　/　${esc(t.batch)}　/　${when(t.created)}</p><div class="row"><b>${esc(f?.rule || t.state)}</b><span>${t.elapsed ?? 0} s</span></div>${f?.reasons.length ? '<div class="alert">' + esc(f.reasons.join(" · ")) + "　｜　需人工核验</div>" : ""}${t.error ? "<p>" + esc(t.error) + '</p><button id="retry">重试任务</button>' : ""}</div>
- <div class="card"><div class="row"><h3>视觉检测　${tag(v?.status || "处理中")}</h3><small>${esc(v?.version)}　${pct(v?.confidence)}</small></div><div class="pair images"><figure><img src="${base}image"><figcaption>原始图像</figcaption></figure>${v ? '<figure><img src="' + base + 'heat"><figcaption>' + (t.kind === "pcb" ? "缺陷定位" : "分类响应热图") + "</figcaption></figure>" : ""}</div>
+    `<div class="card hero"><div class="row"><h2>${esc(t.name)}　${tag(f?.status || t.state)}</h2>${ok ? '<a href="' + base + 'report">下载报告 ↓</a>' : ""}</div><p>${esc(t.id)}　/　${esc(t.batch)}　/　${when(t.created)}</p><div class="row"><b>${esc(f?.rule || t.state)}</b><span>${t.elapsed ?? 0} s</span></div>${f?.reasons.length ? '<div class="alert">' + esc(f.reasons.join(" · ")) + "　｜　需人工核验</div>" : ""}${t.error ? "<p>" + esc(t.error) + '</p><button id="retry">重试任务</button>' : ""}</div>
+ <div class="card"><div class="row"><h3>视觉检测　${tag(v?.status || (t.error ? "未完成" : "处理中"))}</h3><small>${esc(v?.version)}　${pct(v?.confidence)}</small></div><div class="pair images"><figure><img src="${base}image"><figcaption>原始图像</figcaption></figure>${v ? '<figure><img src="' + base + 'heat"><figcaption>' + (t.kind === "pcb" ? "缺陷定位" : "分类响应热图") + "</figcaption></figure>" : ""}</div>
  ${v ? "<p>" + v.size.join(" × ") + " px　·　分值 " + v.score.toFixed(4) + "　·　阈值 " + v.threshold.toFixed(4) + "　·　" + v.ms + " ms</p>" : ""}
- ${v?.boxes.length ? "<details><summary>查看 " + v.boxes.length + " 个缺陷框及坐标</summary>" + v.boxes.map((z) => "<p>" + esc(z.label) + "　" + pct(z.confidence) + "　[" + z.bbox.join(", ") + "]</p>").join("") + "</details>" : "<small>热图仅用于解释分类响应，不能据此定位裂纹。</small>"}</div>
+ ${v?.boxes.length ? "<details><summary>查看 " + v.boxes.length + " 个缺陷框及坐标</summary>" + v.boxes.map((z) => "<p>" + esc(z.label) + "　" + pct(z.confidence) + "　[" + z.bbox.join(", ") + "]</p>").join("") + "</details>" : !v ? "" : t.kind === "pcb" ? "<small>未检出达到阈值的缺陷框。</small>" : "<small>热图仅用于解释分类响应，不能据此定位裂纹。</small>"}</div>
  <div class="pair"><div class="card"><h3>尺寸测量　${tag(t.gauge && !v ? "计算中" : m.value >= m.lo && m.value <= m.hi ? "OK" : "NG")}</h3><h2 class="number">${t.gauge && !v ? "—" : m.value.toFixed(3)} <small>mm</small></h2><p>公差区间　${m.lo} – ${m.hi} mm</p><small>${esc(m.source)}</small>${Number.isFinite(m.calibration_proxy_mm) ? `<p>标定误差参考 ${m.calibration_proxy_mm.toFixed(4)} mm · ${m.manual_review ? "需复测" : "仅供参考"}</p>` : ""}${t.gauge && v ? '<img src="' + base + 'view">' : ""}</div>
- <div class="card"><h3>水泵音频　${tag(a?.reasons.length ? "拒识" : a?.status || "处理中")}</h3>${a ? "<p>异常分 " + a.score.toFixed(4) + "　阈值 " + a.threshold.toFixed(4) + "</p><small>置信度 " + pct(a.confidence) + "　·　" + a.rate + " Hz　·　" + a.ms + " ms</small>" : ""}<audio controls src="${base}audio"></audio></div></div>
- <div class="card"><div class="row"><h3>执行记录</h3><a target="_blank" href="/api/tasks/${t.id}">查看 JSON ↗</a></div>${trace(t)}</div>`;
+ <div class="card"><h3>水泵音频　${tag(a?.reasons?.length ? "需复听" : a?.status || (t.error ? "未完成" : "处理中"))}</h3>
+ ${a ? audioDetail(a) : ""}<audio controls preload="metadata" src="${base}audio"></audio></div></div>
+ <div class="card"><div class="row"><h3>执行记录</h3><a target="_blank" href="/api/tasks/${encodeURIComponent(t.id)}">查看 JSON ↗</a></div>${trace(t)}</div>`;
   $("rail").innerHTML =
     `<div class="card"><div class="row"><h3>智能诊断</h3><small>VLM + RAG</small></div>${d ? '<div class="obs"><b>视觉观察</b>　' + esc(d.observation) + "<br><small>" + esc(d.version) + " · " + d.vlm_ms + " ms</small></div><b>处置建议</b><p>" + esc(d.advice) + "</p>" : "<p>" + esc(t.error || "等待模型结果与引用…") + "</p>"}
  ${ok ? '<button class="primary full" id="fill">填写人工复核</button>' : ""}${t.reviews.map((r) => "<p>" + esc(r.reviewer) + " · " + esc(r.action) + "<br>" + esc(r.opinion) + "<br><small>" + when(r.stamp) + "</small></p>").join("")}</div>
@@ -293,6 +298,16 @@ async function load(uid) {
     );
   if (!ok && !t.error && !$("desk").hidden)
     refresh = setTimeout(() => load(t.id), 1600);
+}
+function audioDetail(a) {
+  const score = (n) => (Number.isFinite(n) ? n.toFixed(4) : "—");
+  const changed =
+    Number.isFinite(a.base_score) && Math.abs(a.score - a.base_score) > 1e-7;
+  return `<p>模型判定 ${esc(a.status)}　·　阈值 ${score(a.threshold)}<br>
+    ${changed ? "原始分 " + score(a.base_score) + " → 校准后 " + score(a.score) : "异常分 " + score(a.score)}</p>
+    <small>${esc(a.version)} · ${esc(a.review_policy)}<br>
+    置信度 ${pct(a.confidence)} · ${esc(a.rate)} Hz · ${esc(a.ms)} ms</small>
+    ${a.reasons?.length ? '<p class="notice">拒识原因　·　' + esc(a.reasons.join("、")) + "</p>" : ""}`;
 }
 function trace(t) {
   return (
@@ -327,7 +342,19 @@ bind("auth", async (f) => {
 });
 $("login").oncancel = (e) => e.preventDefault();
 window.addEventListener("DOMContentLoaded", async () => {
-  let m = await api("mode");
+  let m;
+  try {
+    m = await api("mode");
+  } catch (error) {
+    $("tip").textContent = "暂时无法读取后端状态，请检查服务后刷新页面。";
+    $("auth").querySelector("button").textContent = "重新连接";
+    $("auth").onsubmit = (event) => {
+      event.preventDefault();
+      location.reload();
+    };
+    $("login").showModal();
+    return;
+  }
   $("secret").hidden = m.local;
   $("tip").textContent = m.local
     ? "本机演示账号，仅限回环地址。"

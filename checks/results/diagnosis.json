@@ -1,0 +1,72 @@
+[
+ {
+  "test": "SIM-05-01",
+  "kind": "cast",
+  "sha256": "2d3b55d3b975d302e7c485b6a674c1b9b17d818040b2d0c71a4a84ad69d6faf1",
+  "expected": "复核标定和公差",
+  "observed": {
+   "version": "qwen3-vl:2b",
+   "embedding": "qwen3-embedding:0.6b",
+   "observation": "未见明显异常",
+   "advice": "复核标定和公差。融合规则依据 [F-36] 融合判定与冲突。仅作教学辅助，禁止生产放行。",
+   "rag_ms": 0,
+   "vlm_ms": 2472,
+   "trace": [
+    "校验任务关联",
+    "检索教学资料",
+    "视觉模型观察原图",
+    "按融合规则生成复核建议"
+   ],
+   "inspection_id": "SIM-05-01",
+   "ms": 2487.9
+  },
+  "refs": [
+   "F-36",
+   "B-22",
+   "B-23",
+   "B-13",
+   "B-04",
+   "B-02",
+   "C-37",
+   "F-34"
+  ],
+  "hit": true,
+  "traceable": true,
+  "advice_ok": true
+ },
+ {
+  "test": "SIM-05-05",
+  "kind": "pcb",
+  "sha256": "252a00450eb408a307fc49142b609e6852d087be5af77f5f77f3b366eb0a588e",
+  "expected": "隔离样件并复查检测区域",
+  "observed": {
+   "version": "qwen3-vl:2b",
+   "embedding": "qwen3-embedding:0.6b",
+   "observation": "轮廓不规则",
+   "advice": "核对原图与适用工艺规范。隔离样件并复查检测区域。同转速、负载下复听并复测。融合规则依据 [F-36] 融合判定与冲突。仅作教学辅助，禁止生产放行。",
+   "rag_ms": 0,
+   "vlm_ms": 2402,
+   "trace": [
+    "校验任务关联",
+    "检索教学资料",
+    "视觉模型观察原图",
+    "按融合规则生成复核建议"
+   ],
+   "inspection_id": "SIM-05-05",
+   "ms": 2404.5
+  },
+  "refs": [
+   "F-36",
+   "B-22",
+   "B-23",
+   "B-13",
+   "B-15",
+   "B-14",
+   "C-37",
+   "F-34"
+  ],
+  "hit": true,
+  "traceable": true,
+  "advice_ok": true
+ }
+]

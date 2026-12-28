@@ -1,0 +1,30 @@
+[
+ {
+  "file": "object_01_a.jpg",
+  "item": "length",
+  "measured_mm": 83.67724609375,
+  "reference_mm": 85.6,
+  "tolerance_min_mm": 85.5,
+  "tolerance_max_mm": 85.69999999999999,
+  "absolute_error_mm": 1.9227539062499943,
+  "relative_error_pct": 2.246207834404199,
+  "over_limit_mm": 1.82275390625,
+  "status": "NG",
+  "calibration_proxy_mm": 0.16286401498406844,
+  "manual_review": true
+ },
+ {
+  "file": "object_01_b.jpg",
+  "item": "length",
+  "measured_mm": 83.23982238769531,
+  "reference_mm": 85.6,
+  "tolerance_min_mm": 85.5,
+  "tolerance_max_mm": 85.69999999999999,
+  "absolute_error_mm": 2.360177612304682,
+  "relative_error_pct": 2.757216836804535,
+  "over_limit_mm": 2.2601776123046875,
+  "status": "NG",
+  "calibration_proxy_mm": 0.15367128356216875,
+  "manual_review": true
+ }
+]

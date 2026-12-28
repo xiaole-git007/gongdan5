@@ -10,6 +10,8 @@ COPY backend backend
 COPY database database
 COPY samples samples
 COPY badcases badcases
+COPY evaluation/results/summary.json evaluation/results/summary.json
+COPY checks/results/summary.json checks/results/summary.json
 RUN mkdir -p frontend runtime
 CMD ["uvicorn","backend.app:app","--host","0.0.0.0","--port","8000"]
 

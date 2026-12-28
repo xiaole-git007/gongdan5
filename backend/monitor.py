@@ -1,7 +1,5 @@
 """工单 05。只记录结构化运行信息，不保存正文、查询串、文件或登录信息。"""
 from datetime import datetime, timezone, timedelta
-from pathlib import Path
-import json
 import logging
 import time
 import uuid
@@ -80,12 +78,3 @@ def dashboard():
                 requests=recent("method,source as path,code,ms,error", "kind='api'"),
                 inferences=recent("source as service,name,version,ms,code,output,error", "kind='model'"),
                 exceptions=recent("source,error as detail", "error<>''"))
-
-
-def evaluation():
-    p = Path("evaluation/results/summary.json")
-    extra = Path("checks/results/summary.json")
-    data = json.loads(p.read_text("utf8")) if p.exists() else {}
-    if extra.exists():
-        data["supplemental"] = json.loads(extra.read_text("utf8"))["metrics"]
-    return data

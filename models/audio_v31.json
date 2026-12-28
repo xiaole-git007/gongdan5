@@ -1,0 +1,12 @@
+{
+ "version": "audio_v3.1",
+ "parent": "audio_v3.0",
+ "device": "id_04",
+ "validation_sha256": "35930caa4ba0538e857bb16865d859230144e3976209a978d0c592f3e09f2fe5",
+ "n": 802,
+ "normal": 702,
+ "quantile": 0.995,
+ "secondary_cutoff": 0.8263152498006822,
+ "compensation_weight": 0.25,
+ "base_threshold": 0.3971659541130066
+}

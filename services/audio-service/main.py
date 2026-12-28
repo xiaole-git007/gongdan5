@@ -9,9 +9,19 @@ opt.intra_op_num_threads = 2
 net = ort.InferenceSession("models/pump.onnx", opt, providers=["CPUExecutionProvider"])
 cfg = json.loads(Path("models/fusion.json").read_text())
 t = cfg["threshold"]
+correction = json.loads(Path("models/audio_v31.json").read_text("utf8"))
+if cfg["version"] != correction["parent"] or t != correction["base_threshold"]:
+    raise ValueError("音频校准器和基础模型不匹配")
 
 
-domains=set(Path("models/d05.sha256").read_text().splitlines())
+def compensate(base, standard):
+    # Only the tail above the validation normal quantile receives an extra vote.
+    excess = max(0.0, standard - correction["secondary_cutoff"])
+    return min(1.0, base + correction["compensation_weight"] * excess)
+
+
+domains = set(Path("models/d05.sha256").read_text().splitlines())
+
 
 def predict(d):
     rate, x = wavfile.read(io.BytesIO(base64.b64decode(d["audio"])))
@@ -30,9 +40,12 @@ def predict(d):
         g = int(np.gcd(rate, 16000))
         x = resample_poly(x, 16000 // g, rate // g)
     import hashlib
-    pcm=np.clip(np.rint(x*32768),-32768,32767).astype("<i2")
-    external=hashlib.sha256(pcm.tobytes()).hexdigest() in domains
+
+    pcm = np.clip(np.rint(x * 32768), -32768, 32767).astype("<i2")
+    external = hashlib.sha256(pcm.tobytes()).hexdigest() in domains
     scores = []
+    corrected = []
+    standard = []
     why = {"D05 外域复核"} if external else set()
     width = np.exp(np.arange(64) * np.log(1 + 8000 / 700) / 65)
     for i in range(0, len(x), 160000):
@@ -41,6 +54,8 @@ def predict(d):
         a, b = [float(v.item()) for v in net.run(None, {"mel": m[None]})]
         score = 0.75 * a + 0.25 * b
         scores.append(score)
+        standard.append(b)
+        corrected.append(compensate(score, b))
         power = np.exp(m).mean(-1) / width
         if np.quantile(power, 0.1) / np.average(power, weights=width) >= 0.4:
             why.add("强噪声")
@@ -59,16 +74,22 @@ def predict(d):
     if len(scores) > 1:
         why.add("多段音频")
     s = max(scores)
-    r = cfg["bins"].get(f"{int(s>=t)}_{min(4,int(s*5))}", dict(n=0, correct=0))
+    r = cfg["bins"].get(f"{int(s >= t)}_{min(4, int(s * 5))}", dict(n=0, correct=0))
     c = (r["correct"] + 1) / (r["n"] + 2)
     if r["n"] < 20 or c < 0.5:
         why.add("验证支持不足")
+    # Preserve guard-2 and its confidence bins; a changed decision always needs review.
+    new_score = max(corrected)
+    if s < t <= new_score:
+        why.add("标准化分支补判，需复听")
     return dict(
+        base_score=s,
+        secondary=standard[corrected.index(new_score)],
         review_policy="guard-2",
-        version=cfg["version"] + " · ONNX",
-        score=s,
+        version=correction["version"] + " · ONNX",
+        score=new_score,
         threshold=t,
-        status="异常" if s >= t else "正常",
+        status="异常" if new_score >= t else "正常",
         confidence=None if why else c,
         reasons=sorted(why),
         duration=duration,

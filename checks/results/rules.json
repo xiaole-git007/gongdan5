@@ -1,0 +1,579 @@
+[
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-01",
+   "visual": {
+    "inspection_id": "SIM-05-01",
+    "status": "OK",
+    "confidence": 0.9
+   },
+   "audio": {
+    "inspection_id": "SIM-05-01",
+    "status": "正常",
+    "confidence": 0.9,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.2,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R1",
+   "NG"
+  ],
+  "real": {
+   "status": "NG",
+   "rule": "R1 尺寸超差",
+   "reasons": [],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-01",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-02",
+   "visual": {
+    "inspection_id": "SIM-05-02",
+    "status": "NG",
+    "confidence": 0.8
+   },
+   "audio": {
+    "inspection_id": "SIM-05-02",
+    "status": "异常",
+    "confidence": 0.9,
+    "reasons": []
+   },
+   "measure": {
+    "value": 19.8,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R1",
+   "NG"
+  ],
+  "real": {
+   "status": "NG",
+   "rule": "R1 尺寸超差",
+   "reasons": [],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-02",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-03",
+   "visual": {
+    "inspection_id": "SIM-05-03",
+    "status": "NG",
+    "confidence": 0.8
+   },
+   "audio": {
+    "inspection_id": "SIM-05-03",
+    "status": "异常",
+    "confidence": 0.9,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R2",
+   "NG"
+  ],
+  "real": {
+   "status": "NG",
+   "rule": "R2 双模态异常",
+   "reasons": [],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-03",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-04",
+   "visual": {
+    "inspection_id": "SIM-05-04",
+    "status": "NG",
+    "confidence": 0.6
+   },
+   "audio": {
+    "inspection_id": "SIM-05-04",
+    "status": "异常",
+    "confidence": 0.2,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R2",
+   "NG"
+  ],
+  "real": {
+   "status": "NG",
+   "rule": "R2 双模态异常",
+   "reasons": [
+    "音频置信不足"
+   ],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-04",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-05",
+   "visual": {
+    "inspection_id": "SIM-05-05",
+    "status": "NG",
+    "confidence": 0.8
+   },
+   "audio": {
+    "inspection_id": "SIM-05-05",
+    "status": "正常",
+    "confidence": 0.8,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R3",
+   "NG"
+  ],
+  "real": {
+   "status": "NG",
+   "rule": "R3 视觉拦截",
+   "reasons": [
+    "视觉与音频结论冲突"
+   ],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-05",
+   "ms": 0.0
+  },
+  "conflict": true,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-06",
+   "visual": {
+    "inspection_id": "SIM-05-06",
+    "status": "NG",
+    "confidence": 0.6
+   },
+   "audio": {
+    "inspection_id": "SIM-05-06",
+    "status": "正常",
+    "confidence": 0.9,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.1,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R3",
+   "NG"
+  ],
+  "real": {
+   "status": "NG",
+   "rule": "R3 视觉拦截",
+   "reasons": [
+    "视觉与音频结论冲突"
+   ],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-06",
+   "ms": 0.0
+  },
+  "conflict": true,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-07",
+   "visual": {
+    "inspection_id": "SIM-05-07",
+    "status": "OK",
+    "confidence": 0.9
+   },
+   "audio": {
+    "inspection_id": "SIM-05-07",
+    "status": "异常",
+    "confidence": 0.9,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R4",
+   "REVIEW"
+  ],
+  "real": {
+   "status": "REVIEW",
+   "rule": "R4 证据待核",
+   "reasons": [
+    "视觉与音频结论冲突"
+   ],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-07",
+   "ms": 0.0
+  },
+  "conflict": true,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-08",
+   "visual": {
+    "inspection_id": "SIM-05-08",
+    "status": "OK",
+    "confidence": 0.2
+   },
+   "audio": {
+    "inspection_id": "SIM-05-08",
+    "status": "正常",
+    "confidence": 0.9,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R4",
+   "REVIEW"
+  ],
+  "real": {
+   "status": "REVIEW",
+   "rule": "R4 证据待核",
+   "reasons": [
+    "视觉置信不足"
+   ],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-08",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-09",
+   "visual": {
+    "inspection_id": "SIM-05-09",
+    "status": "OK",
+    "confidence": 0.8
+   },
+   "audio": {
+    "inspection_id": "SIM-05-09",
+    "status": "正常",
+    "confidence": null,
+    "reasons": [
+     "拒识"
+    ]
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R4",
+   "REVIEW"
+  ],
+  "real": {
+   "status": "REVIEW",
+   "rule": "R4 证据待核",
+   "reasons": [
+    "音频置信不足",
+    "拒识"
+   ],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-09",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-10",
+   "visual": {
+    "inspection_id": "SIM-05-10",
+    "status": "OK",
+    "confidence": 0.7
+   },
+   "audio": {
+    "inspection_id": "SIM-05-10",
+    "status": "正常",
+    "confidence": 0.6,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": true
+   }
+  },
+  "expected": [
+   "R4",
+   "REVIEW"
+  ],
+  "real": {
+   "status": "REVIEW",
+   "rule": "R4 证据待核",
+   "reasons": [
+    "标定误差可能影响公差判定，需复测"
+   ],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-10",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-11",
+   "visual": {
+    "inspection_id": "SIM-05-11",
+    "status": "NG",
+    "confidence": 0.5
+   },
+   "audio": {
+    "inspection_id": "SIM-05-11",
+    "status": "正常",
+    "confidence": 0.8,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R4",
+   "REVIEW"
+  ],
+  "real": {
+   "status": "REVIEW",
+   "rule": "R4 证据待核",
+   "reasons": [
+    "视觉与音频结论冲突",
+    "视觉置信不足"
+   ],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-11",
+   "ms": 0.0
+  },
+  "conflict": true,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-12",
+   "visual": {
+    "inspection_id": "SIM-05-12",
+    "status": "NG",
+    "confidence": 0.5
+   },
+   "audio": {
+    "inspection_id": "SIM-05-12",
+    "status": "异常",
+    "confidence": 0.9,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R4",
+   "REVIEW"
+  ],
+  "real": {
+   "status": "REVIEW",
+   "rule": "R4 证据待核",
+   "reasons": [
+    "视觉置信不足"
+   ],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-12",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-13",
+   "visual": {
+    "inspection_id": "SIM-05-13",
+    "status": "OK",
+    "confidence": 0.8
+   },
+   "audio": {
+    "inspection_id": "SIM-05-13",
+    "status": "正常",
+    "confidence": 0.9,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.0,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R5",
+   "OK"
+  ],
+  "real": {
+   "status": "OK",
+   "rule": "R5 三项符合",
+   "reasons": [],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-13",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-14",
+   "visual": {
+    "inspection_id": "SIM-05-14",
+    "status": "OK",
+    "confidence": 0.6
+   },
+   "audio": {
+    "inspection_id": "SIM-05-14",
+    "status": "正常",
+    "confidence": 0.6,
+    "reasons": []
+   },
+   "measure": {
+    "value": 19.9,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R5",
+   "OK"
+  ],
+  "real": {
+   "status": "OK",
+   "rule": "R5 三项符合",
+   "reasons": [],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-14",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ },
+ {
+  "inputs": {
+   "inspection_id": "SIM-05-15",
+   "visual": {
+    "inspection_id": "SIM-05-15",
+    "status": "OK",
+    "confidence": 0.8
+   },
+   "audio": {
+    "inspection_id": "SIM-05-15",
+    "status": "正常",
+    "confidence": 0.9,
+    "reasons": []
+   },
+   "measure": {
+    "value": 20.1,
+    "lo": 19.9,
+    "hi": 20.1,
+    "manual_review": false
+   }
+  },
+  "expected": [
+   "R5",
+   "OK"
+  ],
+  "real": {
+   "status": "OK",
+   "rule": "R5 三项符合",
+   "reasons": [],
+   "review_required": true,
+   "version": "03-3 rule-1.1 / 教学配对",
+   "inspection_id": "SIM-05-15",
+   "ms": 0.0
+  },
+  "conflict": false,
+  "passed": true
+ }
+]
