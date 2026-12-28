@@ -1,6 +1,7 @@
 from typing import Optional
 from .pipeline import *
 from . import monitor
+from .badcases import router as badcase_router
 import asyncio, contextlib
 from fastapi import FastAPI, HTTPException, Request, Response, UploadFile, Form
 from fastapi.responses import JSONResponse, PlainTextResponse
@@ -363,6 +364,7 @@ def metrics():
     )
 
 
+app.include_router(badcase_router)
 app.middleware("http")(monitor.observe)
 app.get("/api/monitor")(monitor.dashboard)
 app.get("/api/evaluation")(monitor.evaluation)
